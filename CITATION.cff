@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "Please cite the paper below for the mathematical results. Cite the software version as well when using the checks."
+type: software
+title: "Exact checks for Projected Monopole Identities, Vanishing Stabilization Counts, and Critical Yamabe Obstructions on Exotic Four-Manifolds"
+version: "1.0.0"
+authors:
+  - family-names: Huang
+    given-names: Haozun
+    orcid: "https://orcid.org/0009-0001-3656-0400"
+license: MIT
+repository-code: "https://github.com/u5n/monopole-stabilization-yamabe-obstructions"
+keywords:
+  - four-manifolds
+  - projective twists
+  - monopole degree
+  - Yamabe invariant
+  - skein width
+preferred-citation:
+  type: article
+  title: "Projected Monopole Identities, Vanishing Stabilization Counts, and Critical Yamabe Obstructions on Exotic Four-Manifolds"
+  authors:
+    - family-names: Huang
+      given-names: Haozun
+      orcid: "https://orcid.org/0009-0001-3656-0400"
+  version: "1.0.0"
+  status: preprint
+  year: 2026
+  pages: 39
+  filename: "Monopole-Stabilization-Yamabe-Obstructions-1.0.0.pdf"
+  license: CC-BY-4.0
+  license-url: "https://creativecommons.org/licenses/by/4.0/"

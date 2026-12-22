@@ -1,0 +1,108 @@
+\section{Critical Ricci control and the Euler measure}\label{critical}
+
+\begin{thm}\label{orlicz}
+Fix $v,r_0,K>0$ and $\alpha>1$. There is a positive lower bound on $\delta$ for the normalized metrics on $H$ satisfying
+\begin{equation}\label{ric}
+ |B(x,r)|\ge v r^4\quad(0<r\le r_0),\qquad
+ \int_H |\Ric|^2\log^\alpha(e+|\Ric|)\le K.
+\end{equation}
+The same holds with the integral condition replaced by a uniform bound and uniform absolute continuity of the $L^{2,1}$ Ricci norm. A uniform scalar Sobolev inequality with a zeroth order term can replace the volume condition.
+\end{thm}
+
+Uniform absolute continuity means that $\sup\|1_A\Ric\|_{2,1}$ over the family and $|A|\le b$ tends to zero with $b$. For the last assertion apply $\|w\|_4^2\le C(\|dw\|_2^2+\|w\|_2^2)$ to a distance cutoff. This gives $|B(x,r/2)|^{1/2}\le C(4/r^2+1)|B(x,r)|$. Iteration on volume ratios with their Euclidean small-scale limit gives the required lower bound for $r\le1$.
+
+We prove the endpoint chart and volume estimates, since the $p>2$ arguments have no positive power of the rescaling radius at this exponent. We use Lorentz spaces with $\|f\|_{p,1}=\int_0^\infty t^{1/p} f^*(t)\,dt/t$ and $\|f\|_{p,\infty}=\sup t^{1/p} f^*(t)$ for the decreasing rearrangement. Universal constants may absorb equivalent norms. The norm of curvature at $(2,1)$ is scale invariant in dimension four. For $0<b<e^{-1}$ split the integral to $b$ where $f^*(t)\le t^{-1/4}$ and its complement. The first contribution is at most $4b^{1/4}$. On the second use Cauchy--Schwarz with weight $\log^\alpha(1/t)$ and $\log(e+f^*)\ge\log(1/t)/4$. This gives the bound
+\[
+ 4b^{1/4}+2^\alpha K^{1/2}
+  \left(\int_0^b\frac{dt}{t\log^\alpha(1/t)}\right)^{1/2}.
+\]
+Thus \eqref{ric} suffices. Along a contrary sequence the total volumes are bounded and the complementary part of the norm is controlled as well.
+
+\subsection{Upper volume ratios at the critical exponent}
+
+Here is a direct comparison valid on any smooth four-manifold on balls with compact closure. About a center use polar density $J$ up to the first cut time, $t$ radial distance and $a=(J'/J-3/t)_+$. With $R=|\operatorname{Ric}|$, Riccati gives $a'+a^2/3+2a/t\le R$ on its positive set. Fix outer radius $r$. All norms below are on $B_r$. For $z=(a-\lambda)_+$,
+\[
+ (z^3J)' \le \{3R z^2-\lambda a z^2-3(a+\lambda)z^2/t\}J .
+\]
+The initial term vanishes and the final terms are nonnegative, including at a truncated cut time. Integrate first on each ray and then in angle. For $a>2\lambda$ the second term in magnitude is at least $2\lambda^4$. Hence, with $B=\|R\|_{2,1}$ and $X=\|a\|_{4,\infty}$,
+\[
+ X^4\le C\int R a^2\le C B X^2,\qquad
+ \int a^3/t\le\int R a^2\le C B^2 .
+\]
+The second bound uses $\lambda=0$. The weak norm is finite for an individual smooth ball by its own Ricci lower bound. This truncation avoids the lost $a^4$ coefficient at $p=2$.
+
+Set $D=\sup_{0<\rho\le r}\operatorname{Vol}B_\rho/\rho^4$ (finite separately), $I=\int a/t^3$. On the positive set
+\[
+ (aJ/t^2)'\le (R/t^2+2a^2/(3t^2)-a/t^3)J.
+\]
+Use $\|t^{-2}\|_{2,\infty}\le\sqrt D$ and Cauchy--Schwarz for the middle term. This gives $I\le B\sqrt D+C B\sqrt I$, hence $I\le C(B\sqrt D+B^2)$. Finally $(J/t^3)'\le aJ/t^3$ and cutting a ray only decreases the left-hand density. Integrating first for areas then for volumes yields $D\le\omega_4+I/4$, with $\omega_4$ the Euclidean unit ball volume. Absorption gives
+\begin{equation}\label{vol}
+                         D\le C(1+B^2).
+\end{equation}
+All integrations use the smooth density before the cut. Positive-part derivatives are interpreted almost everywhere. In particular \eqref{ric} gives two-sided volume ratios and uniformly small rescaled Ricci norms on small balls. It also makes $\int_{B_r}|\operatorname{Ric}|^2$ uniformly small, by $L^{2,1}\subset L^2$.
+
+\subsection{Harmonic radius}
+
+\begin{lem}\label{radius}
+Under the two volume ratios up to a fixed scale and uniform absolute continuity of the critical Ricci norm, there are $\epsilon_0,c_0>0$ such that any ball of radius $r\le r_0/2$ with $\int|\mathrm{Rm}|^2<\epsilon_0$ has harmonic radii at least $c_0 r$ on its half-ball. The charts defining the radius are smooth harmonic coordinates, normalized at the center, with
+\begin{equation}\label{chart}
+            \|g-I\|_\infty+\|Dg\|_{4,1}+\|D^2g\|_{2,1}<\epsilon
+\end{equation}
+for a sufficiently small fixed $\epsilon$. The radius is the supremum of radii of metric balls on which such coordinates exist. The norm is taken in the coordinates and constant metric rescaling is accompanied by coordinate rescaling. Image domains contain the concentric Euclidean ball of comparable radius by path lifting. One can cap radii at a fixed large multiple of $r_0$ before rescaling.
+\end{lem}
+\begin{proof}
+We record the details of compactness used in the contradiction. The Euclidean analytic estimates are Calder\'on--Zygmund at $L^{2,1}$ (interpolate at exponents straddling two), the order-one potential estimate $L^{2,1}\to L^{4,1}$ (interpolate the ordinary fractional integration estimates), and the Newtonian potential estimate $L^{2,1}\to L^\infty$ from the weak $L^2$ norm of $|x|^{-2}$. Products of two $L^{4,1}$ fields lie in $L^{2,1}$, by the rearrangement product inequality using one weak norm. The same estimates apply locally with cutoffs. Smooth compactly supported data are dense in $L^{2,1}$, so the endpoint potentials are continuous. These facts do not assert compactness of the critical Sobolev embedding.
+
+\emph{Equicontinuity.} In harmonic coordinates the Ricci equation has the form
+\[
+  \Delta_0 g=(I-g^{-1})D^2g+Q(g^{-1},Dg)-2\operatorname{Ric},
+  \qquad |Q|\le C|Dg|^2 .
+\]
+Here the first term contracts the two derivative indices. On a Euclidean ball of radius $s$ in such a chart let $N(s)$ denote the sum of the last two norms in \eqref{chart}, and $b(s)$ the local Ricci norm. The Newtonian potential $w$ of the right side restricted to this ball satisfies
+\[
+  \|w\|_\infty+\|Dw\|_{4,1}+\|D^2w\|_{2,1}
+  \le C(\epsilon N(s)+b(s)).
+\]
+The remainder is Euclidean harmonic. The harmonic interior bounds on its derivative, using the $L^{4,1}$ norm of that derivative, give for $0<\theta<1/4$
+\[
+  N(\theta s)\le C(\theta+\epsilon)N(s)+C b(s).
+\]
+Indeed the scaled suprema of the first and second derivatives on the half-ball are bounded by $C(N(s)+b(s))$. Restricting their norms to the smaller ball gains factors $\theta,\theta^2$. Choose $\theta$ then $\epsilon$ so the coefficient is less than $1/2$. Iteration gives uniform smallness of $N(s)$ on small interior balls when $b(s)\to0$ uniformly. The endpoint oscillation estimate $\operatorname{osc}_{B_{s/2}}g\le C\|Dg\|_{L^{4,1}(B_s)}$ follows by the first-order representation against $|x|^{-3}$ and subtraction of an average. Hence the metrics are equicontinuous. Subsequence convergence is uniform, weak $W^{2,2}$ and strong $W^{1,q}$ for $q<4$ locally. Changes of harmonic charts have bounded derivative by ellipticity and satisfy a homogeneous scalar nondivergence equation for each component. Freezing the uniformly continuous coefficients on small subballs and absorbing gives interior $W^{2,p}$ bounds for any fixed finite $p$ by the Euclidean estimates. In particular transitions converge in $C^1$ on smaller overlaps.
+
+\emph{Blowup.} If the radius lemma fails choose balls with both the normalized minimum radius on the half-ball and the full curvature energy tending to zero. Pick points where radius divided by distance to the outer boundary is within a factor two of its infimum. That ratio is positive for each smooth compact ball by finitely many smaller harmonic charts. Rescale by the radius there, which tends to zero. The normalized center radius is one. On every fixed ball the other radii are bounded below by $1/4$ eventually. Volume ratios persist on every fixed scale. The Ricci norms tend to zero locally by \eqref{vol} and absolute continuity. The preceding chart estimates are uniform in these rescalings. The usual pointed chart construction applies here. Take nets at a small fraction of the uniform radius, with bounded cardinality on each bounded ball by volume packing. Take diagonal limits of distances, coordinate maps on smaller subballs and their overlap maps. Uniform bi-Lipschitz bounds give actual chart images around the limiting centers. Shrinking overlap domains before taking limits gives inverse transitions and their cocycle identities by uniform convergence. Length comparison by subdivision inside charts identifies the limit metric, and compactness of closed bounded balls gives completeness. Compare the chart argument of Anderson \cite[\S2]{And}. We justify the endpoint regularity and continuity at a flat limit below.
+
+The limiting metric has zero curvature in distributions by weak convergence of second derivatives and strong convergence of first derivatives in $L^3$. It satisfies the harmonic-coordinate Ricci equation. The same regularity argument works for a weak Einstein limit on an unscaled chart. For clarity, write the quadratic term as $bDg$ with $\|b\|_4\le C\epsilon$ by weak lower semicontinuity. Localize a component system by a cutoff. The resulting right side, apart from $(I-g^{-1})D^2+bD$, lies in $L^2\cap L^3$ because $Dg\in L^4$ and the Einstein source is bounded. Extend the two small coefficients by zero. On $\mathbb R^4$ apply these two terms to the Newtonian inverse of a source in $L^p$, $p=2,3$. The operator norm is at most $C_p\epsilon$ by the second-derivative and first-derivative potential estimates. For small $\epsilon$ invert by the same Neumann series at both exponents. The compactly supported localized field is recovered from its Laplacian, so $D^2g\in L^3$ and $Dg\in L^{12}$ locally. Ordinary elliptic estimates and the harmonic equation now give smoothness. The gain here comes from simultaneous inversion at two exponents.
+
+The complete flat blowup has Euclidean lower volume growth at every scale. A nonidentity free Euclidean deck isometry has a nonzero translation along its fixed linear subspace. A cyclic fundamental slab then has at most cubic volume growth (center the orthogonal linear part at its fixed point). Hence the limit is $\mathbb R^4$.
+
+\emph{Recovering a larger harmonic chart.} On each smaller blowup chart one actually has strong convergence in the norms of \eqref{chart}. Apply the Euclidean estimates to a cutoff times the difference from the smooth limiting metric. The coefficient of the second derivative of the difference is $O(\epsilon)$, and the first derivative term has $L^{4,1}$ coefficient bounded by $C\epsilon$ on sufficiently small balls, using smoothness for the limit. Absorb both terms. The terms with coefficient differences times fixed derivatives tend to zero by uniform convergence, the Ricci norm tends to zero, and cutoff errors go to zero in $L^{2,1}$ by strong $W^{1,3}$ convergence. This proves the assertion locally, hence on compact subdomains. The coordinate identity
+\[
+    D^2 y=\Gamma_x Dy-\Gamma_y(y)(Dy,Dy)
+\]
+then gives strong $L^{4,1}$ convergence of second derivatives of transitions and, after differentiation, strong $L^{2,1}$ convergence of third derivatives. Compositions here use the uniform Jacobian bounds and approximation by smooth functions in the Lorentz norms.
+
+For detail on the final chart construction, take a finite smaller cover of the closed Euclidean ball of radius four in the limit. Express its Euclidean coordinate functions and a smooth subordinate partition in the limit charts, transport these functions to the moving charts and average with the transported weights normalized to sum to one. Use cutoffs with compact supports inside the chosen overlaps. The resulting map converges to the Euclidean coordinate map in $C^1$ and locally with second derivatives in $L^{4,1}$ and third derivatives in $L^{2,1}$, by the transition estimates. On the moving ball of radius three it is injective eventually. Otherwise two equal images would limit to the same point by the convergence of charts and distances, contradicting uniform local injectivity there. Its image contains the ball of radius $5/2$ by the boundary distance in the limit. The inverse derivative formulas give the same derivative convergence for the inverse maps. In these coordinates the metric therefore converges to Euclidean in \eqref{chart}.
+
+To correct the coordinates to harmonic ones, solve on the Euclidean ball of radius two with identity boundary values. The operator difference from the Euclidean Laplacian tends to zero as a map $W^{3,(2,1)}\to W^{1,(2,1)}$. In fact $Du$ is bounded and $D^2u\in L^{4,1}$ in this domain, the metric tends to identity uniformly and its first and second derivatives tend to zero in the indicated norms. Apply the product rule once. The Dirichlet inverse at these orders is bounded by interpolation of the ordinary smooth-ball estimates. Neumann inversion thus gives a correction tending to zero in $W^{3,(2,1)}$ and in $C^1$. Renormalize at the center by an affine map. On a metric ball of radius $3/2$ the resulting chart satisfies \eqref{chart}, a contradiction.
+\end{proof}
+
+\subsection{Regular and singular parts of the Euler measure}
+
+\begin{proof}[Proof of Theorem~\ref{orlicz}]
+Suppose $\delta_j\to0$. In curvature-operator norms the four-dimensional formula is
+\begin{equation}\label{euler}
+  8\pi^2\chi(H)=\int_H\mathcal E,\qquad
+  \mathcal E=|W^+|^2+|W^-|^2+s^2/24-|\Ric_0|^2/2.
+\end{equation}
+Here $\Ric_0$ is the trace-free Ricci tensor. Thus $L^{2,1}$ control of Ricci bounds the full curvature in $L^2$.
+Total volume is bounded along a contrary sequence. Packing using the lower volume ratio gives bounded diameter and precompactness in the metric sense. Pass to a common compact realization with weak limits of the volume, curvature-energy and signed Euler measures. By \eqref{vol} the limiting volume is nonatomic. Only finitely many points can have curvature mass at least $\epsilon_0$ from Lemma~\ref{radius}. Away from these points use that lemma on balls with smaller energy, shrinking radius to avoid boundary masses.
+
+On each such chart the weak limit is Einstein. Indeed take the anti-self-dual part of the covariant curvature identity on the positive spinor. Pair with a test two-form in that block times each of the three spin generator fields $J_b\psi$ in a local orthonormal spin frame. The projections of smooth test forms and local frame derivatives are controlled in $L^4$ by \eqref{chart}. The covariant first derivatives of the tests are bounded in $L^2$ since $u\le6$. After integration by parts the derivative term tends to zero by $\mathcal G\to0$, and the gauge term by $\|F^-\|_2\to0$. The spin Gram matrix is $uI$. By strong $L^2$ convergence $u\to6$ and weak $L^2$ curvature convergence the entire opposite spin block vanishes. The scalar curvature stays $-4$. This is $\operatorname{Ric}=-g$ in distributions and the regularity argument in Lemma~\ref{radius} applies.
+
+The two fields of \S\ref{axes} have bounded length, approach $\cO$ in measure and have vanishing covariant gradient energy. The connection bounds on each harmonic chart give ordinary local $W^{1,2}$ bounds. Rellich compactness gives two parallel limiting axes. The commuting opposite complex structures split the Einstein metric locally into two surfaces of curvature $-1$. On either block the Weyl eigenvalues are $-2/3,1/3,1/3$, so both Weyl squares are $2/3$ and $\mathcal E=2$.
+
+The signed Euler forms converge distributionally to this density on regular charts. In the local Chern--Simons primitive the connection forms converge strongly in $L^3$ and their exterior derivatives weakly in $L^2$. Thus the cubic term and the pairing with a derivative pass to the limit. Uniform total variation from the full energy bound extends the conclusion to continuous compactly supported tests by approximation, also for uniformly converging moving tests. No strong convergence of individual curvature squares is required.
+
+The ratio bounds and absolute continuity exclude Ricci-square atoms. Since the scalar is fixed, any atom of full curvature energy is then a Weyl-square atom and gives a strictly positive Euler atom by \eqref{euler}. The regular part contributes $2\cdot8\pi^2=8\pi^2\chi(H)$. There is no mass left for such an atom. A finite covering now gives uniform harmonic charts everywhere. On those charts the limiting parallel tensors agree on overlaps by strong local $L^2$ convergence and the $C^1$ transition convergence. Transport their smooth local representatives back, project to the moving traceless bundles and patch with a partition of unity on smaller charts. Pairwise differences tend uniformly to zero on the compact overlaps. The resulting endomorphism has a separated top eigenline everywhere. On a homotopy sphere this line in $\Lambda^+$ is trivial, and its oriented orthogonal plane is trivial because $H^2=0$. But $p_1(\Lambda^+)[H]=3\sigma+2\chi=4$ \cite[\S2]{D}. This contradiction proves the uniform gap.
+\end{proof}
+This finishes Theorem~\ref{D}. In particular a hypothetical endpoint sequence with fixed lower volume ratios must lose uniform integrability in the stated Lorentz norm or have unbounded norms.

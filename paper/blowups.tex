@@ -1,0 +1,98 @@
+\section{Negative blowups and orientation}\label{blowups}
+
+Write $C_k=\#^k\mathbb{CP}^2$, $M_k=-C_k$ and $B_n$ for the spin of $L(n,1)$ \cite[\S4]{D}, with $n$ odd and $B_1=S^4$. Orient $E$ by its nonvanishing count. Throughout $1\le k\le3$ unless stated otherwise. The signs below matter. An oriented negative blowup of $E$ reverses to a \emph{positive} blowup of $-E$.
+
+\subsection{The non-spin input}
+
+Goel \cite{G} proves unmarked exoticness of $M_k\#mE$ for $m\ge1$, all-pairs distinction and curvature estimates with a finite exceptional set. We specify the ingredients used to remove the possible exceptions. These are additional non-spin inputs to this section.
+
+\begin{enumerate}
+\item Use the triple-twist structure with $w_A=w_B=w_C=w_2(TM)$, lifted fourth factor, and framed end group $G$ from Goel's Lemmas 2.1--2.3. Use the orientation of ordered products and the possible single sign under comparisons in Lemma 3.2 on p. 11. In particular oriented spin pieces can have their usual orientations from \cite{D}.
+\item Use Goel's Theorem 4.2 and \S4.3 for compatible finite diagrams, paths, multiplication, projection of tags, the empty-endpoint implication, and the freedom to protect admissible interior pieces. The ordinary spin single problems in these diagrams use the original spin theory. As in Proposition 6.2, only spin homotopy-sphere positions will require the unit and negative-coordinate identities of \cite[Lemma~12.1]{D}.
+\item Use Goel's Propositions 5.1--5.2 and Theorem 5.3 for a bare $M_1$ with positive scalar curvature (PSC) with lower support $\beta_1=(1/4,1/4,1/4,0)$ and framed coefficient $\eta_-$ of magnitude six. Its eight $\mathrm{spin}^c$ indices are $(1-(\pm1\pm1\pm1)^2)/8$. Two are $-1$ and the other six zero. The cokernel Euler integral is the coefficient of $h_Ah_Bh_C$ in $(\sum\epsilon_i h_i)^3$ with $h_i^2=0$, namely $\pm6$. For $B_n$ use the PSC framed odd coefficient $\eta_n$ of \cite[\S12]{D}. Put $\eta_1=1$.
+\end{enumerate}
+
+\subsection{Signed multiplication}
+
+Let $P_1,\ldots,P_s$ be oriented homotopy spheres, each having both a clean endpoint and $\cR(P_i)=\inf\int(s^-)^2<512\pi^2/3$. This includes both signs of $E$ and all the spheres in the construction of \S\ref{knots}. Include empty clean endpoints. Write $P$ for their ordered sum, $a(P)=\sum\nu(P_i)$ and $\beta_k=k\beta_1$, $t_k=\beta_k+q_*$.
+
+\begin{thm}\label{signed}
+In any prescribed finite collection of such comparisons one can enforce the evaluation at $t_k$
+\begin{equation}\label{multiply}
+              v_{P\#M_k\# B_n}=\eta_-^k\eta_n\,a(P)
+\end{equation}
+in product orientations. A change of identification may reverse the sign. If $a(P)\ne0$, every metric has an ordinary solution at some $q\le t_k$. In particular the exceptional sets $\mathcal E_{k,n}$ and $Z_{k,n}$ of \cite[Theorem~6.3]{G} are empty for positive multiplicities of $E$, and the existence conclusion persists with arbitrary additional copies of $-E$.
+\end{thm}
+\begin{proof}
+The framed index on a piece with $b_1=b^+=0$, signature $-k$, is
+\[
+  I_k(q)=3k-4\sum_{i=A,B,C}q_i-24q_D.
+\]
+The signature term is the rank-24 spin index density. The three adjoint twists give the trace-free doublet roots. Thus $I_1(\beta_1)=0$ and $I_k(t_k)=12$. Every doublet coordinate of $t_k$ is negative, and so is the sum. This gives precisely the locally free final target needed for $8\,\mathrm{ev}$. It is important here that $k<4$.
+
+Use low-energy punctured \emph{spin} copies for the $P_i$. The sphere decorations can be chosen with the extra open condition that each intersection of the stabilizer with $G_{iD}=G_i\times G_D$ is finite on a negative position, and the negative mass there is at most three \cite[\S3]{Huang}. Here a negative position has at least one negative coordinate. For compatibility with the non-spin diagram, first choose common insertion and cylinder data as in Goel's Lemma 2.3. The cylinder and insertion terms have nonnegative charges. At each low spin single the extra condition already holds on its unperturbed compactification and persists near that support. Choose these singles before the paths and stretches. On the separate spin unit and clean copies make the usual choices for \cite[Lemma~12.1]{D}, linked only in the original targets. No strengthened decoration or unit assertion is used on a non-spin factor. The proof of closedness of the lifted single current uses only injectivity for open inclusion and the common cylinder conjugation. The finite upper rectangles for this procedure are chosen backwards from $t_k$ with the single-piece lower bounds. Empty endpoint or diffeomorphism comparisons may be added in the original targets.
+
+In a charge decomposition the $k$ bare factors contribute $\beta_k+b$ with $b\ge0$, and the PSC spin contributes $b'\ge0$. This follows from the unperturbed support on those singles before stretching, including the nonnegative cylinder terms. The spin letters must therefore sum to $q_*-b-b'$. In particular each doublet has a negative witness among these letters. Suppose there are at least two negative spin positions.
+
+If one witnesses two doublets retain it alone, leaving a negative spin position unretained. Otherwise retain one witness each for $A,B$. The witness for $C$ is distinct and unretained.
+
+Keep all the bare and $B_n$ tags as well. The retained spin tags alone give finite stabilizer at a generic transport parameter where each of the finitely many quaternionic transports is nonzero. Indeed two projections are finite and the remaining identity component would lie in the third doublet times the triplet, where the extra open condition kills it. Include the open product target into the original target at $t_k$ and project it to transports with only retained tags. All three targets are locally free after outgoing quotient, so both maps preserve evaluation by \cite[Lemma~11.1]{D}. The multiplication formula of \cite[\S3]{Huang} still applies since all the end torsors are the same. The omitted negative spin position now factors through its zero class on transports. This is the only deletion that is needed.
+
+Consequently there is one negative spin position. Its budget of three forces precisely $q_*$ there, zero on every other spin letter, $b=b'=0$, and the minimal tuple on all bare pieces. The case of an empty word has zero contribution by the same support condition. Keeping the $q_*$ tag and replacing the other spin letters by transport units leaves the clean evaluation at that position. The right-hand factors have framed index zero. Integration first in the rightmost vertical direction gives exactly their ordinary framed degrees as in \cite[\S12]{D} and Goel's Proposition 6.1. Each contributing summand has the same product sign since units and the minimal vertical factors have even degree and the ordering stays fixed. This proves \eqref{multiply}. Adding a path to an empty endpoint would force zero, proving the assertion without passing to any infinite interpolation.
+\end{proof}
+
+\begin{cor}
+Whenever $a(P)\ne0$,
+\[
+ \|s^-\|_2\ge 4\pi\sqrt{8-2k},\qquad
+ Y(M_k\#B_n\#P,[g])<-4\pi\sqrt{8-2k}
+\]
+for every class, with the weak upper bound for the invariant.
+\end{cor}
+\begin{proof}
+As the constant term in the defect identity is $3(4-k)\pi^2$ by \cite[Theorem~6.4]{G}, the weak bound follows from \eqref{ordinarydefect}. At equality for the negative Yamabe representative the spinor is nonzero and parallel, the moment minimizes, and $F^-=0$. The local spin-curvature argument of \cite[\S2]{Huang} is unchanged by sign lifts. The opposite block is zero by parallelism and the free infinitesimal spin action on a nonzero spinor. Hence the metric is Einstein. Its nonzero rank-one positive spin curvature gives a parallel real axis in $\Lambda^+$ by Bianchi. The axis orients since $H^1(-;\mathbb F_2)=0$ here. This contradicts $b^+=0$.
+\end{proof}
+
+\subsection{Recovering the sign after translation}
+
+\begin{cor}\label{sign}
+For any two such words $P,P'$ and any homotopy sphere $T$,
+\[
+ M_k\#B_n\#P\#T\cong M_k\#B_n\#P'\#T
+             \quad\Longrightarrow\quad a(P)=a(P').
+\]
+Consequently $E\#\CPb$ and $E\#\CP^2$ are distinct even without orientation. More generally $M_k\#B_n\#(mE)\#h(-E)$ retains the full $m$ coordinate after every common homotopy-sphere stabilization.
+\end{cor}
+\begin{proof}
+Both sums have signature $-k$, so comparisons preserve orientation. We describe a finite interpolation to avoid assuming an orientation convention for unordered words. For $j=0,1$ add $jE$ to each word. Put $M_k\#B_n$ first and use fixed ordered sphere lists followed by $\ell$ copies of $T$. Choose one common upper bound $d$ on the total order of nonvanishing mixed differences at zero for these finite alphabets by Goel's Proposition 6.2 ($5L+3$ suffices). Enlarging the diagram keeps the single problems and floors fixed. The fixed extra letters may be handled by taking evaluations at their specified multiplicities in the multivariate Newton formula. Equivalently, expand from zero up to these multiplicities and up to $\ell=2d+1$. Include every required difference of order $>d$ in this \emph{finite} box. Each list of values agrees there with a polynomial of degree at most $d$ in $\ell$ in its ordered orientations.
+
+For $\ell=1,\ldots,2d+1$ the hypothesized diffeomorphism, with extra summands, equates the two values up to sign. Impose all these comparisons in the same finite diagram. Their squares are polynomials of degree at most $2d$, so agree also at zero. Compare at zero to \eqref{multiply} by a permutation, again allowing a sign. Dividing by the same nonzero squared bare factor gives $(a(P)+j\nu(E))^2=(a(P')+j\nu(E))^2$. Subtraction for the two $j$ gives the result. To compare the opposite blowups reverse the positive one, obtaining $M_1\#(-E)$, whose sum is zero. The negative one has sum $\nu(E)\ne0$.
+\end{proof}
+
+\paragraph{The ordinary module.}
+Akhmedov--Park \cite[Theorem~1 and Corollary~2]{AP} give a different obstruction. Substituting $\Sigma=X_i$ in Theorem 1 and using \cite[\S1]{X} supplies an infinite-dimensional ordinary rational degree-$(0,0)$, zero-homology summand, by the ordinary-to-derived comparison in that proof. Thus \emph{any} smoothing $W$ of $C_k$, $k\ge1$, yields an exotic $(-W)\# X_i$ after reversing the comparison. In particular $X_i\#\overline{\mathbb{CP}}{}^2$ is covered irrespective of the result of the forward count.
+The ordinary comparison does not evaluate $\nu(X_i)$. In the opposite direction, the signed formula for $E$ requires no skein computation on $E$.
+
+\subsection{An empty endpoint for the reversed core}
+
+\begin{prop}
+Take a single forward core $P$ of \S\ref{necks}, for example $E$ or any knot bar. On $P\#M_1$ there are long-neck metrics such that the only possible ordinary charge among all compatible projective index-zero sectors and their lower charges is the triple twist at $t_1=(-3/4,-3/4,-3/4,0)$. On $(-P)\#M_1$ even that possibility is absent, simultaneously for \emph{all} these twists. Here and below lower charges use the same twist as their index-zero parent. On $(-P)\# M_k$ with arbitrary $k\ge1$, the triple twist has no ordinary solution at any $q\le t_k$ on suitable common long-neck metrics.
+\end{prop}
+\begin{proof}
+Take one sphere vertex and $k$ PSC negative projective vertices with long round necks, with the preparations and limits of Lemma~\ref{localcharge}. The projective descent of \S\ref{necks} applies on the unitary lifts, using negative rather than hyperbolic intersection forms. For each exceptional generator label by $m_j\in\{1,3\}$ the number of nontrivial doublet bits and $d_j\in\{0,1\}$ the triplet bit. Indeed $w_A+w_B+w_C=w_2(TM)$ requires odd parity on every generator. In units of $1/4$ the local charges on that vertex are congruent to the corresponding bits, since the generator has square $-1$.
+
+For an index-zero parent $q^0$ the weighted sum $L(q)=q_A+q_B+q_C+6q_D$ satisfies
+\[
+  L(q)\le L(q^0)=-3+3k/4 .
+\]
+This uses the $3k$ signature term and the zero positive Betti number. In particular \emph{all} coordinates of a putative solution are bounded along a contrary sequence. Theorem~\ref{A} bounds the negative parts, then the weighted inequality bounds the positive ones. Thus cut simultaneously in all four factors by the same small-band argument. Denote by $q^S$ the limiting charges on the sphere vertex, with the Chern-number sign (the negative of the signed masses in the neck proof). All are integers. On each PSC vertex the local self-dual energy tends to zero, so the limiting charges are nonnegative and at least the respective bits divided by four. On the sphere $q_D^S\ge0$ by the localized projected bound, and
+\[
+ 3+\sum_j(m_j+6d_j-3)/4
+  \ \le\ -L(q^S)\ \le\ \sum_{i=A,B,C}(-q_i^S)_+
+  \ \le\ \begin{cases}3&\text{forward},\\2&\text{reverse}.\end{cases}
+\]
+The reverse bound uses the same fixed-ball curvature test at saturation. For the triple twist each summand in the correction is zero, proving the reverse assertion for every $k$.
+
+At $k=1$ the index congruence requires $m_1+6d_1\equiv3\bmod4$. The four candidates $1,3,7,9$ leave only $3,7$. The value seven costs four sphere units, impossible. Three means all doublet bits and zero triplet bit. In the forward case equality must hold everywhere. The local doublet masses are each one by Lemma~\ref{localcharge}, the triplet charge is zero, the bare projective charges are minimal, and no coordinate can have dropped from the parent. This is exactly $t_1$.
+\end{proof}
+For $P=E$, Goel's Theorem~6.4 guarantees existence on the forward side, hence the charge on these metrics is precisely $t_1$. Reversing $E\#\CP^2$ gives the empty side. This gives a second proof of the single-summand distinction, using only the forward existence input from the non-spin theory. Theorem~\ref{C} follows.

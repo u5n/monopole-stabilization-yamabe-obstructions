@@ -1,0 +1,135 @@
+\section{A common Einstein core for the knot bars}\label{knots}
+
+The geometry of \cite[\S2]{X} separates the choice of two knots from a fixed manifold with faces $O$. The latter is obtained from a four-holed sphere bundle over a pair of pants by filling a thickened corner. The bars pair its faces. Two bars contain the knot exteriors, and four torus caps close the resulting boundary. We keep the seam, section and polygon labels of that construction. We identify the open interior first, including the meridian of the corner, and then give the metric extension in the specified markings.
+
+\subsection{The open surface and the corner}
+
+In the affine fiber with coordinate $w$, delete
+\[
+  p=-a,\qquad q=a,\qquad y=1,\qquad z=\infty .
+\]
+Downstairs use $t=a^2\in\mathbb P^1\setminus\{0,1,\infty\}$. The unordered pair is well defined. Start with $0<a<1$. A positive loop $B$ at $0$ interchanges $p,q$ by a positive half twist. A positive loop $C$ at $1$ moves $q$ once positively around $y$ while $p$ makes a contractible excursion. With paths along the real interval these are precisely $\sigma_1,\sigma_2^2$. One can retract the base to its two generating circles, so these mapping classes with unparametrized cuffs identify the oriented bundle. At infinity the coordinate $w/a$ exhibits the half turn interchanging the pair. Compare \cite[\S2]{X}.
+
+Upstairs the base has the four punctures $0,1,-1,\infty$. Normalizing by $(w+a)/(2a)$ sends the first two points to $0,1$ and the third to $(1+a)/(2a)$, a M\"obius parameter. Thus the complement before the corner operation is $\mathcal M_{0,5}$ with the \emph{additional} smooth fiber at parameter $1/2$ removed. Write $S_0=\overline{\mathcal M}_{0,5}$, $D_0$ for the ten boundary curves, $F$ for that smooth fiber. The projection has four sections and three singular fibers of two components each. The model by three blowups, $D_0\sim-2K$ and $K^2=5$ are as in \cite[\S4.1]{Y}. Locally at $a=1$ put
+\[
+  x=a-1,\qquad v=(w-1)/(a-1)-1 .
+\]
+The rotating vertical component is $x=0$ and the $q$ section is $v=0$. The positive normal loop of $x=0$ at fixed small $v$ runs once around the base and once around the rotating disk in the stationary frame. It is $x_7=x_5+w_C$. The positive normal loop of $v=0$ is $x_0$. These signs are fixed by the positive meridians in \cite[\S2]{X}.
+
+Insert the ray $(1,2)$ at this corner and at its deck translate on the other section at $a=-1$. Keep the new exceptional curves in the open surface. In the coordinates $x,b=v/x^2$ the two angular columns in the basis $(x_7,x_0)$ are $(1,2),(0,1)$. Indeed $w-1=x(1+v)$ at the first center. The killed meridian is
+\[
+       x_7+2x_0=x_5+w_C+2x_0,\qquad w_C=x+y
+\]
+in the homology notation of \cite[\S2]{X}, where $x,y$ now denote generators. Its image is $(-3x-y)+(x+y)+2x=0$. Changing the second sign gives $-4x\ne0$. A compact band in $\log|b|$ adds $D^2\times S^1\times I$ with this meridian. The two arms of the cut $|\log|v|-2\log|x||\le L$ retract to collars of the old branches. The centers are exchanged, hence there is one such filling downstairs.
+
+The cone adjacent to the vertical ray has determinant two. On its uniformizer $(u,h)\mapsto(x,v)=(uh,h^2)$, the group acts by $(-u,-h)$. The strict boundary is $u=0$, the new divisor is $h=0$, and the open part excludes $u=0$. On $|u|=\text{const}$ a general normal orbit has period $2\pi$, the central orbit period $\pi$. This gives the exceptional \emph{orbit}, with smooth total collar, on seam 7. The other cone is unimodular, and seam 0 loses one cuff. The half-turn at $B$ has a different origin. Over $a=0$ the stationary branch has its normal angle divided by two. The bubble has involution $w/a\mapsto-w/a$, with one fixed point off the deleted sections and node, giving the exceptional orbit on seam 6. Over infinity both fixed points are deleted. At the two fixed sections there the local action changes both signs, giving the extra half-sum sections of \cite[\S2]{X}. On the excised open surface the deck group acts freely. This accounts separately for both cable seams and both half-sums.
+This identifies the quotient $U$ with the interior of $O$. Each new exceptional curve upstairs has precisely two boundary points removed. Their image is a holomorphic $\C^\times$ in $U$.
+
+\subsection{Positivity and the log volume}
+
+Let $\pi:\widehat S\to S_0$ denote the two modifications and $D'$ the strict transform of $D_0+F$. For either new exceptional curve $J$, $J^2=-1/2$. This follows also by first inserting $(1,1)$, blowing up its intersection with the section to insert $(1,2)$, and contracting the intervening $(-2)$-curve. The pullback of $J$ to this resolution is the last exceptional plus half the intervening curve. The toric form $dx/x\wedge dv/v$ has a simple logarithmic pole along the new ray. Removing that ray from the boundary consequently gives
+\[
+ \mathcal L=K_{\widehat S}+D'=\pi^*(-K+F)-J_+-J_-,
+ \qquad \mathcal L^2=5+4-2(1/2)=8 .
+\]
+Here $F^2=0$, $-K\cdot F=2$.
+
+For ampleness check every irreducible curve. Each new exceptional has degree $1/2$. A singular fiber component has original degree $1$ and loses at most $1/2$, since the vertical equation has weight one. Smooth fibers have degree $2$. Every section in the boundary has original degree $2$ and loses at most $1$, since the two centers lie on \emph{different} sections of weight two. For any other horizontal curve $C$ let $d=C\cdot F>0$. From $-2K\sim D_0$ one has $-K\cdot C\ge3d/2$ by intersecting with the three singular fibers and the four sections. At a center the exceptional coefficient of $C$ is the least $(1,2)$-weight of a monomial of its local equation, at most twice its ordinary multiplicity, thus at most $2d$ by intersection with that fiber. The loss of degree is half this coefficient at each center. Hence the strict transform has degree at least $(3/2+1-2)d=d/2$. The surface is projective by the weighted blowup construction. The surface Nakai--Moishezon criterion applied to a Cartier multiple proves ampleness.
+
+Work upstairs to avoid any issue with fixed divisor components of the involution. The only quotient points here are the two index-two charts of the corner calculation, at smooth points of the orbifold boundary. Apply the following construction, with the local one-branch version at those two charts. It uses the differential estimates in \cite[\S8]{Y} and the argument in \cite[\S11]{Y}.
+
+Choose a positive orbifold Hermitian metric on $\mathcal L$ with curvature $\nu_0$, correcting a projective metric near the isolated quotient points by small invariant squared-coordinate potentials. Use invariant choices, permuting the component metrics under the involution. For defining norms let $t_i=-\log|s_i|$ and $\eta=-2\sum\log(C+t_i)$ with $C$ large. Then $\omega_0=\nu_0+dd^c\eta$ is a complete K\"ahler metric. Its singular normal model is $(dt_i^2+d\theta_i^2)/t_i^2$ and the tangential metric is uniformly positive. On an index-two chart take the smooth local cover before unwrapping the one punctured coordinate. The action there is free off the removed branch. The same estimates follow since the invariant smooth terms have bounded derivatives and the derivatives of the cusp factors are bounded on recentered disk charts. In the log frame the volume density of the metric on the canonical line and that of $\omega_0^2$ are comparable with log ratio bounded with all derivatives on these charts.
+
+Wu--Yau's lemma \cite[Lemma~30]{WY} now applies to that log ratio as in \cite[\S11]{Y}. Uniqueness gives an invariant solution $\omega=\omega_0+dd^c u$ with $\mathrm{Ric}=-g$, uniformly equivalent to the model with all chart derivatives bounded. The volume calculation uses bounded $d^c(\eta+u)$ in the cusp metric and cutoffs at depths $[T,2T]$ with bounded gradients on tails of vanishing volume. Integrating the exact difference $\omega^2-\nu_0^2$ gives zero. Thus upstairs volume is $2\pi^2\mathcal L^2=16\pi^2$. The free quotient $U$ has volume $8\pi^2$, scalar curvature $-4$ and contains the indicated entire curve after precomposing with the exponential.
+
+\subsection{An extension with bounded curvature derivatives}
+
+\begin{prop}\label{extend}
+For each pair of knots there are metrics on $X(K_0,K_1)$ equal to the Einstein metric on an exhaustion of $U$, with complement of volume $O((1+\log T)/T)$ and uniformly bounded curvature derivatives of every fixed order on the whole manifold.
+\end{prop}
+\begin{proof}
+\emph{Truncation.} Write $\epsilon=1/T$. Choose fixed tubular collars of the divisor components, disjoint product bidisks at their nodes, equivariantly upstairs. Near a node use the two radial variables $\log t_i$, with angular metrics $t_i^{-2}d\theta_i^2$. Along one component take a connection circle metric of radius $1/t_i$ over a fixed metric on the punctured component with exact cusp ends near nodes. Choose the connections product there, using the node trivializations, and use invariant metrics in finite charts. These collar models can be constructed using normal disk bundles outside smaller node disks and the actual normal coordinates on the node disks. In the transition annuli the normal coordinate changes by a smooth unit to first order, with higher errors exponentially small in $t_i$. Hence model metrics and the K\"ahler--Einstein metric are uniformly comparable with bounded derivatives of every fixed order on the same unwrapped charts. Interpolate by a convex cutoff between depths $T$ and $2T$ in either variable as in \cite[\S11]{Y}. Flatten each radial warping to constant at depth $3T$ over a bounded interval in $\log t_i$. This changes only $O(T^{-1})$ volume. At corners round with fixed profiles in these logarithmic variables leaving a torus strip between the two faces. Both radii there are comparable to $\epsilon$.
+
+\emph{Faces.} In the quotient each regular fiber has length a fixed multiple of $\epsilon$, including at the stationary branch where the normal circle is divided by two. The bases are truncated pants or annuli with an order-two cone. The last cusp circles have length comparable to $\epsilon$ and have product buffers. In a section the fiber form is $\epsilon(d\theta+\alpha)$ up to a fixed factor. For a required integral shear of a section use a fixed circle-valued map, linear in angle on every end, as in \cite[\S2]{X}. Its angular derivative in the scaled fiber coframe costs at most $C\epsilon t_j\le C'$ along a cusp. The same bound holds for all fixed derivatives on unwrapped charts. Thus fixed-length product buffers can interpolate to the bar trivializations with bounded curvature and volume $O(\epsilon)$. At a finite isotropy orbit this construction takes place in the smooth chart before dividing by the finite rotation.
+
+\emph{Handle bars.} Write $H_K$ for the compact three-manifold of genus-two boundary used in a handle bar $S^1\times H_K$. Keep the bar circle at radius $\epsilon$. Join the two truncated pairs of pants on $\partial H_K$ along the three marked annular strips with bounded axial lengths and circle radii comparable to $\epsilon$.
+Use the prescribed attaching pants. Their shear integers satisfy the three leg equations because the sums are $4,2,3,3$ \cite[\S2]{X}. The two cable fillings match since $2x_{10}-x_6$ maps to $2x_{11}-x_7$. In the angular frame on a cuff a shear has size bounded by a constant times $\epsilon t$ with $\epsilon=1/T$ and cusp parameter $t\le C T$. Derivatives with respect to $\log t$ obey the same estimate. The self and external annuli therefore have flat product buffers in the actual marking. Constant factors in their lengths can be adjusted on fixed buffers.
+
+Parametrize each stretched annulus as follows. On $-1\le s\le1$ choose a smooth odd $\zeta$, nondecreasing, equal to $\pm1$ in fixed neighborhoods of the endpoints, with $\zeta'>0$ near zero. Write
+\[
+ x_l(s)=s+(l-1)\zeta(s),\qquad
+ dr^2+(\partial_s x_l)^2ds^2+e^{-2 b_l(x_l)}d\theta^2 .
+\]
+Take $l=l(r)\ge l_0$ initially $\log T+O(1)$ and finally fixed, with all derivatives of positive order bounded, constant near both ends. Use $b_l(x)=l-|x|$ except in fixed bands about $0,\pm l$, smoothed with a constant central strip and constant outer buffers. Now $\partial_s x_l\ge1$ and the metric at the \emph{outer} ends is independent of $r$ in the same coordinates, hence attaches smoothly to fixed pants bodies. In the orthonormal coframe the relevant coefficients are derivatives of $b_l(x_l)$ and $\partial_r\log(\partial_s x_l)$. To see the uniform higher derivative bounds without assuming estimates for quotients involving high derivatives of $\zeta$, choose $\zeta'$ with flat exponential tails at the endpoints of its positive interval, for instance proportional to $\exp(-1/(a^2-s^2))$ on $|s|<a<1$. Then $|\partial_s^j\zeta'|\le C_{j,\gamma}(\zeta')^{1-\gamma}$ for every $\gamma>0$. In each derivative of $\zeta'/[1+(l-1)\zeta']$ the initial factor gains $O(1/l)$ and each derivative costs at most $O(l^\gamma)$, by the product rule. The same argument applies after differentiating with $(\partial_s x_l)^{-1}\partial_s$ or $\partial_r$. For $b_l$ use $(\partial_s x_l)^{-1}\partial_s=\partial_x$ and the bounded velocity $l'\zeta$. This proves uniform bounds at every fixed order. Local charts can also use $x$ on unit patches with the angular coordinate unwrapped and rescaled by its local radius. Each slice has bounded area by integration in $x$. The fourth, bar-circle, radius is $\epsilon$, giving cost $O(\epsilon\log T)$ including buffers. Extend the terminal fixed metric over any fixed compact $H_K$ by a product collar and an interior metric. This needs no incompressibility, fibration or geometric assumption on $H_K$.
+
+\emph{Cable bar and caps.} On the remaining bar interpolate the matched Seifert metrics in the finite chart over a common orbifold base. The exceptional orbit identification extends since the two cabling slopes match. The volume is $O(\epsilon)$. Write $T(k)=\left(\begin{smallmatrix}k&1\\-1&0\end{smallmatrix}\right)$ in the successive seam bases. At a torus strip the two radii are both comparable to $\epsilon$. The four unsigned products are $(T(2)T(1))^2,(T(1)T(2))^2,T(1)^3,T(0)^2$, all $-I$, with one sign reversal in each circuit \cite[\S2]{X}. Consequently the specified linear marking allows a constant torus metric after a bounded interpolation, then a disk cap of cost $O(\epsilon^2)$. The same bounds hold for higher derivatives in the interpolated cusp charts because the changes of normal coordinates have exponentially decaying nonlinear terms and the angular shears have the bounds above. Thus we can retain the \emph{exact} complete Einstein metric to depth comparable to $T$, placing all the interpolation and its fixed-width buffers outside a slightly smaller truncation. The cost of that entire exceptional region is $B_T=O((1+\log T)/T)$.
+\end{proof}
+
+Integration yields $\cR(X)\le128\pi^2$ and $Y(X)\ge-\beta$ by the scalar negative-part characterization \cite{LP,LeB}. On $-X$ the fixed reverse ball of \S\ref{necks} rules out $q\le q_*$ along this sequence, hence $\nu(-X)=0$ by \cite[Corollary~4.2]{D}. Indeed the proof of Lemma~\ref{localcharge} works on the single uncut vertex. If $\nu(X)\ne0$ then $Y(X)=-\beta$, unattained by \cite[\S4]{Huang}. Proposition~\ref{extend} supplies precisely the input for all forward and reverse substitutions in Theorem~\ref{B}.
+
+\subsection{What is left on the filling}\label{relative}
+
+\begin{prop}\label{three}
+For all sufficiently large $T$ the ordinary forward endpoint at $q_*$ is clean. For a fixed large smooth truncation $N$ let $Z=\overline{X\setminus N}$. With the near-canonical boundary condition of \cite[\S7]{Y} let $d_Z(\ell)$ be the signed reduced Dirichlet count of relative line class $\ell$ and reference relative grade of the diagonal doublet. At each such stage the sum is finite and
+\begin{equation}\label{mod}
+              \nu(X)\equiv \pm\sum_{\ell\in\Z^3} d_Z(\ell)\pmod3 .
+\end{equation}
+\end{prop}
+\begin{proof}
+On the exact Einstein region take the Chern connection and tautological form of \cite[\S6]{Y}. This is the ordinary Dirac operator, since the K\"ahler spin connection is Levi-Civita. Extend by the ordinary operator throughout. On the complement use positive spin itself for the three reference factors and the trivial fourth factor \cite[\S6]{Y}, with the connections induced by Levi-Civita and the trivial one. The bounds of Proposition~\ref{extend} apply on fixed-size local covers. This uses only the calibrated core and bounded geometry on its complement. There is no requirement to extend a nonzero reference spinor over the closed sphere.
+
+Apply \cite[Proposition~6.1 and Corollary~6.2]{Y} with $\eta=0$. This gives compactness, no lower charge and convergence on any fixed core ball up to gauge. In particular the hypothesis at one point of \cite[Proposition~5.2]{Y} is satisfied for every solution once $T$ is large. Equivalently, a noncentral parallel doublet gauge would split a bundle with $c_2=-1$ on a homology sphere, impossible. The three central signs cannot be compensated by a nonidentity triplet rotation at the canonical orbit. These ordinary endpoints are clean \cite[\S4]{D}. For clarity, the cyclic permutation of the three doublets can be compensated on the canonical orbit by the rotation cycling the triplet axes. The resulting order-three symmetry has centralizer $\SU(2)_{\rm diag}\times S^1$ and fixed matter
+\[
+     \operatorname{Sym}^3 U_{\rm diag}\oplus
+                    (U_{\rm diag}\otimes_{\R}\R^2).
+\]
+Here the circle rotates the plane at speed one and the diagonal coroot has squared norm three. The cyclic reduction of \cite[Proposition~5.2]{Y} equates the integer degree modulo three, up to one orientation sign, to this fixed count at diagonal charge $-1$ and trivial absolute circle line. The orbit condition at one point suffices for this identification.
+
+Take a smooth rounded boundary $Y=\partial N$ at a \emph{fixed} large depth, sufficiently far from the compact thick part to choose ordinary product-coordinate buffers in the cusp models. Use all of $N$ including its thick part. The two-sided collar of the required fixed width is exactly K\"ahler--Einstein with canonical data. Its geometry on covers is uniformly bounded, or one can first fix the depth and use compactness of the collar. Its chart multiplicities are now fixed, so $m_{\rm chart} B_T\to0$. The volumes and boundary areas stay bounded. Thus \cite[Theorem~7.1]{Y} applies, with the near-canonical branch defined by the spinor itself \cite[\S5]{Y}. The relative grade records the change in second Chern number from positive spin for the diagonal lift and the relative square of the circle line. At grade zero the core Dirichlet problem is regular with one solution \cite[Lemma~7.4]{Y}. In particular its index is zero. The transmission index is zero \cite[\S5]{Y}. The reference calculation is valid even before establishing nonemptiness \cite[\S7]{Y}. Homotopy and additivity of the separated index give zero on $Z$ for the reference sector. All grade-zero sectors have this same index by excision \cite[\S7]{Y}. This last step avoids assuming any torus action on $Z$.
+
+Excision and the exact sequence of $(X,N)$ give
+\[
+ H^2(Z,Y;\mathbb Z)\simeq H^2(X,N;\mathbb Z)
+  \simeq H^1(N;\mathbb Z)\simeq\mathbb Z^3 ,
+\]
+since $N$ has the homotopy type of $O$ and \cite[\S2]{X} gives its abelianization. Every such class maps to zero in $H^2(Z)$ by naturality through $H^2(X)=0$. Its relative square vanishes by the relative--absolute cup product. \emph{All} these relative lines are therefore topologically eligible. Distinct identifications at a cut must be summed as in \cite[\S7]{Y}. Compactness and local constancy of the relative class in the collar gauge give finite support for a fixed problem. The orientation comparison is common to the sectors \cite[\S7]{Y}. The product formula proves \eqref{mod}.
+\end{proof}
+
+There is a geometric reason for keeping the cut fixed. At a terminal cuff of radius $1/T$ the covering multiplicity is of order $T$ and at a corner of order $T^2$. Even a fixed interior in $H_K$ contributes a positive multiple of $1/T$ to $B_T$. Thus the small product required by the cutting theorem fails there. The strip calibration in \cite[\S8]{Y} has different monodromy. The commutator $[a,\lambda^{\pm1}]$ of the knot marking in \cite[\S2]{X} lies beyond our cut.
+
+Baykur \cite[Theorem A and Lemma~4]{Bay} identifies $X(U_0,K_1)$ with $S^4$ for the unknot $U_0$. Both degrees vanish by positive scalar curvature. Thus the sum in \eqref{mod} vanishes modulo three on actual fillings. A universal nonzero contribution from the core alone is impossible.
+
+\subsection{Two indices and a cost of absorption}
+
+Write $\cS$ for the oriented connected-sum monoid of homotopy spheres and $V=\Q\otimes\operatorname{Gr}(\cS)$. The linear character of \cite[\S6]{Huang} takes $[E],[-E]$ to the coordinate vectors and $[X]$ to $(a_X,0)$ with $a_X=\nu(X)/\nu(E)$. Indeed the word identity on these letters extends to common translations for detecting relations by polynomial interpolation. If $W+P=W+P'$ then the two polynomials of $\ell$ at $\ell W+P,\ell W+P'$ agree on all positive integers, hence at zero. Proposition~\ref{three} places $a_X$ in $|\nu(E)|^{-1}\Z$.
+
+\begin{cor}
+For any distinct selected $X_i,X_j$, either one extends $E,-E$ to a triple freely generating even after every common translation, or two disjoint words in these two indices are distinct but become equal after a common translation. The empty word is allowed.
+\end{cor}
+\begin{proof}
+A class outside the plane spanned by $[E],[-E]$ gives a linearly independent triple. Within the plane $[X_i]=a_i[E]$. A zero coefficient gives $W+dX_i=W$ for some $d>0$ by clearing torsion. Otherwise clear denominators and torsion in $s[X_i]-r[X_j]$ with $a_i/a_j=r/s$, $s>0$. For $r>0$ this identifies two positive powers after translation. For $r<0$ a mixed positive word is absorbed. Before translation these words differ by \cite[Theorem~1.3]{M}.
+
+On an infinite list with no such triple, either infinitely many coefficients vanish or infinitely many have a common nonzero sign. In the latter case one may take a positive multiple of each member of any finite sublist of that sign so their coefficients agree. Clear the finitely many torsion orders and sum witnesses against the first member to get a single common translation. The same argument for the disjoint blocks of \cite[\S1]{M} gives initial distinction even after forgetting orientation.
+\end{proof}
+
+\begin{prop}\label{absorb}
+Use the unlifted ordinary-image width $D_W$ at bidegree $(0,0)$ on the puncture of a homotopy sphere $W$ \cite[\S7]{S}. Assume $W+dX_i\cong_{\rm or} W$ with $d\ge1$ for a selected sphere. The parallel copies of the framed core torus on polygon zero give independent classes, including the empty filling, by \cite[Theorem~1.2]{X}. Write $P(W)$ for a puncture and realize the sum as a boundary sum, pushing the copies of $P(W)$ and $dP(X_i)$ into the interior using collars. Fix a smooth metric on $P(W)$ and write $f$ for the self-embedding of its residual copy. Put
+\[
+ J_0=1,\qquad J_j=\sup \|\Lambda^2 D f^j\|,\qquad
+ \lambda=\lim_{j\to\infty} j^{-1}\log J_j .
+\]
+Submultiplicativity gives this extended limit. \emph{Either $D_W$ vanishes identically, or} for some fixed $C$ and all $k\ge1$, $n\ge 2C J_k$,
+\[
+ D_W(n)\ge\prod_{j=0}^{k-1}
+ \left(1+\left\lfloor\frac{n}{2 C d k J_j}\right\rfloor\right)^d.
+\]
+In the second case $\lambda\ge0$. For $\lambda>0$ the quantity $\liminf\log D_W(n)/(\log n)^2$ is at least $d/(2\lambda)$, and for $\lambda=0$ the liminf is infinite. For example $J_j=O((1+j)^a)$, $a\ge0$, gives $\log D_W(n)\ge c_1 n^{1/(a+1)}$ for large $n$ and some $c_1>0$.
+\end{prop}
+\begin{proof}
+If the image is nonzero choose a single ordinary filling representing a nonzero class $b$, allowing labeled balls. Such a choice exists by the spanning definition. Iterate the punctured connected-sum presentation, retaining the \emph{whole} last copy of $P(W)$ as the residual factor. The collars and connecting tubes are precisely the boundary-sum collars. The factorization across empty three-balls \cite[\S6]{M}, \cite[\S1]{X} identifies the filling with $b$ in this last slot and independent powers in all sibling slots with a pure tensor. This only needs the puncture comparison \cite[\S6]{S}. Over the field $\C$, tensoring with $b\ne0$ is injective. This retains independence at every depth, including when the vacuum of $P(W)$ vanishes. The total area is at most $C_0(J_k+d\sum_{j<k} m_j J_j)$ for maximum multiplicities $m_j$, including sufficiently close parallel copies.
+
+Here the area argument needs a small extension. In the \emph{initial} residual filling shrink each coordinate input ball radially, carrying its fixed boundary link on a conical annulus down to the smaller sphere. This is an isotopy of the labeled data for every positive radius. In smooth ball coordinates the area is uniformly bounded since its area element is bounded by a constant times $r\,dr$ times arclength on the link. Round the outer junction once. Apply $f^k$ to this presentation. For fixed $k$, shrink enough that the motions in \cite[\S7]{S} put \emph{all} the resulting small balls off the three-skeleton for a subset of flow parameters of relative measure at least $1/2$. Indeed almost every image of the finitely many centers misses that skeleton, so dominated convergence applies. The area formula used there applies unchanged to surfaces with boundary, and restricting the averaging doubles the bound at most. This proves the product bound after increasing $C$. It also handles any fixed bidegree by defining the corresponding filtered dimension there, without asserting a nonzero image in degree zero.
+
+If $\lambda<0$, the residual and a donor at depth $k-1$ both have areas tending to zero. The bound, or the same area bound with just this donor, contradicts finite dimension at fixed width. For any $a>\max(0,\lambda)$ use $J_j\le C_a e^{aj}$ and $k=\lfloor(\log n-2\log\log n)/a\rfloor$. Summing the logarithms gives lower coefficient $d/(2a)$, then let $a$ decrease. For polynomial $J_j$ choose $k$ a small constant times $n^{1/(a+1)}$ so every base in the product is at least two.
+\end{proof}
+In particular the argument allows a zero vacuum whenever some ordinary image survives. For fixed exponential prices $L^j$, $L>1$, the total number of tuples of price at most $n$ is bounded above by $\prod_{j\le\log_L n}(1+n/L^j)^d$. Its leading logarithmic coefficient is the same $d/(2\log L)$.

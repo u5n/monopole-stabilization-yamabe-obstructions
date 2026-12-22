@@ -1,0 +1,105 @@
+\section{Quantized charges at separating necks}\label{necks}
+
+\subsection{The projective sectors}
+
+Let $V_i$ be oriented real three-plane bundles. Use local lifts of the frame and these four bundles to the spin group and four copies of $\mathrm{SU}(2)$. The coupled spinor descends exactly when
+\[
+  w_A+w_B+w_C=w_2(TM),\qquad w_i=w_2(V_i).
+\]
+Indeed the spin and the three fundamental signs multiply in the action, and the fourth sign acts trivially. Modding out by the kernel leaves a single double-cover obstruction, represented by that sum on triple overlaps. In particular $w_D$ is unrestricted. On the simply connected spaces here the lift to this combined structure, once it exists, is unique up to isomorphism.
+
+Use $q_i=-\langle p_1(V_i),[M]\rangle/4$. For the spaces under discussion every $w_i$ lifts integrally. A projective unitary bundle lifts to a $\mathrm U(2)$ bundle since the obstruction lies in $H^3(M;\mathbb Z)=0$ (lift transition matrices locally, then remove their scalar cocycle). Its adjoint has $p_1=c_1^2-4c_2$ and $w_2=c_1\bmod 2$ by splitting. For a sum of $r$ hyperbolic planes this gives
+\[
+  q_i\equiv-\tfrac12\sum_{j=1}^r a_{ij} b_{ij}\pmod1
+\]
+for ruling bits $(a_{ij},b_{ij})$. On one $Q$ only the pair $(1,1)$ produces a half-integer. The congruence does not assert that a nonzero isotropic twist lifts to $\mathrm{SU}(2)$.
+
+The ASD index of each adjoint is $8q_i-3(1-b_1+b^+)$. In the Dirac density use opposite formal roots of each local doublet, equivalently subtract half the trace root of a unitary lift. The triplet roots are twice those roots and zero. This computes Chern--Weil forms for the descended symbol since the discarded sign cocycles are discrete. The real index equals the complex index after complexification. In dimension four the rank term is $24(-\sigma/8)$ and the four multiplicities in the second Chern character are $12,12,12,32$ as in \cite[\S2]{D}. Thus on sums of homotopy spheres and $rQ$,
+\begin{equation}\label{index}
+              I=-12(1+r)-4(q_A+q_B+q_C)-24q_D .
+\end{equation}
+Conversely, choose integral lifts of the ruling bits and prescribe $c_2$ by the charge congruence. Rank-two unitary bundles with these Chern classes exist by the four-dimensional classification, or by changing the clutching map of a split lift on a ball. Thus the congruences together with the sign equation describe all sectors. The tensors of \S\ref{projection}, including the degree-one test, are equivariant under the combined lift and its central kernel acts trivially.
+
+\begin{prop}\label{oneproduct}
+On $P\#Q$, for any homotopy sphere $P$, a solution at or below index zero has $S/c\ge3+1/936$.
+\end{prop}
+\begin{proof}
+For $q\le q^0$ with $I(q^0)=0$, if $q_D^0\ge0$, the negative doublet mass is at least six. If $q_D^0\le-1$, apply Theorem~\ref{A}. The remaining possibility is $q_D^0=-1/2$. The doublet sum at the upper charge is $-3$, so $n(q)\ge7/2$. The reasoning even allows the two charges to belong to different sectors.
+\end{proof}
+
+\subsection{The geometry of the cuts}
+
+For the empty sum take the round four-sphere, where $S=0$ excludes every charge in the test by \eqref{index}. Otherwise, on a forward vertex take the recovery metrics of \cite[Proposition~11.1]{Y} or the metrics constructed in \S\ref{knots}. They agree on successively larger compact sets with a complete core $(U,g_U)$ of volume $8\pi^2$ and $\Ric=-g_U$. Reverse the orientation for a reverse vertex. Use round products for $Q$. Connect all pieces along a fixed tree. To prepare the ends, flatten small balls in normal coordinates, with scalar curvature bounded on the interpolation annulus. In each Euclidean ball introduce a conformal factor $1+\epsilon\chi(r)/r$, where $\chi=1$ near zero. The outer cutoff has arbitrarily small cost for fixed radii and small $\epsilon$. Near zero $1/r$ is strictly superharmonic. Replacing the constant term by a cutoff at $r\ll\epsilon$ keeps that sign and gives an exact cylinder. Take disjoint preparation balls tending out of the core exhaustion, or shrinking to finitely many reserved points. Rescale to unit ends and insert arbitrarily long round cylinders. The ordinary equations are invariant under constant rescaling with spinor weight $-1$. The limits of $S_v/c$ on the resulting pieces are three on the sphere vertices and zero on the product vertices.
+
+On each reverse vertex reserve a fixed interior ball on which the self-dual spin curvature has rank at least two. We recall why this is possible \cite[\S2]{Huang}. If the rank were at most one everywhere, the Einstein curvature operator on the reversed self-duals, of nonzero constant trace, would be a constant multiple of a line projector. In a local orthonormal frame with first member $\eta$ spanning that line, the off-diagonal Bianchi equations give $(\nabla\eta)_i\wedge\eta=0$. Wedge with $\eta$ is injective on one-forms. Thus the opposite complex structure is parallel. Its product with the original parallel complex structure splits the tangent bundle locally into two parallel planes, both of curvature $-1$. The resulting holomorphic sectional curvatures are bounded above by $-1/2$. But $U$ contains a punctured exceptional curve $\C^\times$ \cite[\S4.1]{Y}. Composing with its exponential cover contradicts the disk Schwarz estimate on arbitrarily large disks. For the knot-bar cores the corresponding curve is constructed in \S\ref{knots}.
+
+\begin{lem}\label{localcharge}
+For all sufficiently late metrics, every ordinary solution in every sector satisfies
+\[
+                q_D\ge0,\qquad \sum_{i=A,B,C}(-q_i)_+\le3m+2h .
+\]
+A forward vertex contributing three positive units contributes one in each doublet.
+\end{lem}
+\begin{proof}
+Suppose there is a failing sequence. Pass to fixed twists and a fixed set $J$ of negative factors. By \eqref{ordinarydefect}, $\mathcal G,\int u^2$ and all $A_i$ are bounded. For $i\in J$, $\|F_i^-\|_2^2=A_i+cq_i\le A_i$. The negative charges lie in a bounded half-integral set and may be held constant. We require no bound on positive charges.
+
+By averaging in the middle half of each cylinder choose a unit band with
+\[
+            \int_{\rm band}\Big(|\nabla_A\psi|^2+u^2+
+                          \sum_{i\in J}|F_i|^2\Big)=o(1)
+\]
+and then an interior slice with small tangential curvature in all selected factors. Both bundles and changes of gauge lift on $S^3$. Since $2>3/2$, weak compactness \cite{Uhl} gives weak $W^{1,2}$ and strong $L^3$ convergence in gauges on the slice to a flat connection. The quadratic Chern--Simons term converges by weak--strong pairing, the cubic one by strong convergence. Flat connections here are pure gauge, so the Chern--Simons integrals tend to zero modulo integers in the $c_2$ normalization. Capping by balls and using relative Chern--Weil gives subsequential limits
+\[
+ N_{vi}=\lim c^{-1}\int_v(|F_i^+|^2-|F_i^-|^2),
+ \qquad\sum_v N_{vi}=-q_i,\quad i\in J .
+\]
+They are integral on each sphere vertex and belong to the corresponding half-integral coset on a product vertex.
+
+Use a nonnegative partition $\chi_v$ constant off the bands with bounded first derivative. Replacing sharp cuts by these weights costs $o(1)$ in the selected energies. Differentiating the weight in either the Dirac identity or the test of Lemma~\ref{projtest} costs at most
+\[
+          C\|d\chi_v\|_4\|\nabla_A\psi\|_{2,\rm bands}
+                                 \|\psi\|_{4,\rm bands}=o(1),
+\]
+since $|B|\le C|\psi|$. Thus, writing subscripts $v$ for weighted quantities,
+\begin{align*}
+ S_v&=\mathcal A_v+\mathcal G_v/2+
+ \int\chi_v\big(eu^2+(u-3s^-/2)^2/24+s^+u/8\big)+o(1),\\
+ S_v-3A_{D,v}&\ge\mathcal G_v+4\int\chi_v h_0 u^2+o(1),\qquad
+ \int\chi_v u^2|R|^2\le416\mathcal G_v+o(1).
+\end{align*}
+In particular $S_v\ge(3+1/936)A_{D,v}+o(1)$. No positive contribution, even a half-unit, comes from $Q$. If $D\in J$, a sphere vertex supplies at least one triplet unit. This is impossible at its limiting budget of three.
+
+Set $b_v=\sum_{i\in J}(N_{vi})_+$. Then $cb_v\le\liminf\mathcal A_v\le\lim S_v$. At $b_v=3$ all defects vanish, including the gradient energy. On the fixed reverse ball in its original scale $u\to6$ in $L^2$. The local curvature test of \cite[\S2]{Huang} excludes this. Indeed put $T=(F_{S^+}+\rho_*(\mu))\psi$ on the Einstein ball. Here the spin curvature is self-dual. Testing $d_\nabla^2\psi$ against a compactly supported cutoff times $T/(1+u)^2$ shows that the integral of $|T|^2/(1+u)^2$ tends to zero. The test and its spinor derivative are bounded and the background coefficients are fixed and smooth. At a minimum of the moment with $u=6$, the spin projection of the infinitesimal stabilizer has dimension at most one \cite[\S2]{Huang}. Hence $T$ cannot vanish on this ball at a minimum. Compactness on a smaller closed ball gives a positive lower bound for the sum of the curvature test and the two algebraic defects, a contradiction.
+
+Thus each reverse vertex supplies at most two. Summing proves the bound since $-q_i=\sum_v N_{vi}$. At saturation on a forward piece the localized proof of \eqref{equalize} makes the three doublet energies asymptotically equal and the triplet energy negligible. Each doublet energy tends to $c$, so all three integer contributions must be one.
+\end{proof}
+
+\subsection{Exclusion and lifting at equality}
+
+For $q\le q^0$ with $I(q^0)=0$, we have $q_D^0\ge q_D\ge0$ and hence
+\[
+ 3(1+r)\le 3(1+r)+6q_D^0=-\sum_{i\in a}q_i^0
+                    \le\sum_{i\in a}(-q_i)_+\le3m+2h .
+\]
+This proves strict exclusion. When $h=0$ and $m=1+r$, equality forces $q_D=q_D^0=0$, no positive doublets, no slack in the order, and no negative signed contribution in the retained factors. Every forward piece saturates, whence $q=q^0=q_b$. By \eqref{mom} and \eqref{ordinarydefect} the full anti-self-dual energy tends to zero. On each product both signs have vanishing energy, also in the triplet.
+
+To see the twist, choose two product patches foliated by entire ruling spheres in each $Q$ away from the preparation balls. Their sizes can be fixed before changing the metric, and four-dimensional curvature energy is conformally invariant on each patch. Fubini gives a sphere in each ruling with tangential $L^2$ curvature tending to zero in its fixed metric. On a two-sphere such a bundle is trivial for small enough curvature. For a direct proof trivialize over the two hemispheres by radial transport. The derivative of the equatorial clutching loop is bounded by the sum of the radial integrals of $|F(\partial_r,\partial_\theta)|$ by the radial gauge formula. Its length is at most a fixed multiple of $\int_{S^2}|F|$, so it lies in a contractible ball. All ruling evaluations vanish. This proves the assertion for every factor.
+
+\begin{lem}\label{finite}
+A sequence at $q_b$ with unit contributions on each sphere vertex in the three doublets, small cut curvatures and a full-rank triplet marginal somewhere has trivial effective isotropy for all sufficiently late stages.
+\end{lem}
+\begin{proof}
+A parallel noncentral doublet gauge would split the lifted connection into lines. On the punctured sphere vertex the line is trivial. On each cut sphere put its potential in coexact gauge. Its $W^{1,2}$ norm is bounded by the tangential curvature norm by the Hodge estimate on the unit $S^3$. The real abelian Chern--Simons integral tends to zero, without integer ambiguity as $H^1(S^3)=0$. Stokes on the trivial line gives zero limiting signed contribution, contradicting one. Thus all doublet gauges are central. A triplet rotation compensating the three signs acts by a scalar on the full marginal and must be the identity. The remaining signs are ineffective.
+\end{proof}
+
+\subsection{The ordinary surface obstruction}
+
+For a compact four-manifold $W$ with boundary, fix a smooth triangulation. An ordinary filling has width at most $n$ if it can be presented with its input balls off the three-skeleton and at most $n$ transverse intersections of its surface with the triangles, avoiding the edges. Write $D_W(n)$ for the dimension over $\C$ of the span of these images at bidegree $(0,0)$ in the unlifted empty-link evaluation \cite[\S7]{S}.
+
+In $Q$ the diagonal has square $+2$. Retain it away from the sum and puncture balls. Its tubular neighborhood is the $+2$ trace of the unknot. Ren--Willis \cite[Theorem~1.4]{RW} imply vanishing of the ordinary $\mathrm{gl}_2$ skein lasagna module of $(P\#Q)^\circ$ for every boundary link, for any closed oriented $P$. Indeed the threshold $-TB(-U)$ for the unknot is one. The same argument uses a line for $\CP^2\#P$ and the antidiagonal for a reversed product. See also Sullivan--Zhang \cite{SZ} for $Q$.
+
+The comparison of \cite[\S1]{S} respects the ordinary framed relations. Since the filtration of \cite[\S7]{S} counts images of these fillings,
+\[
+                      D_{(P\#Q)^\circ}(n)=0 \quad(n\ge0).
+\]
+This includes the ordinary-image vacuum. The lifted comparison for punctured homology spheres does not apply here. This argument leaves the rest of the derived complex undetermined.

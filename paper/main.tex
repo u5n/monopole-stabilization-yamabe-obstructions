@@ -1,0 +1,103 @@
+% SPDX-License-Identifier: CC-BY-4.0
+% Compile from this directory with tectonic --reruns 2 --keep-logs main.tex
+\documentclass[11pt,twoside]{article}
+\usepackage[letterpaper,textwidth=6.25in,textheight=8.95in,headheight=15pt,
+  headsep=17pt,footskip=27pt,centering]{geometry}
+\usepackage[cmex10]{amsmath}
+\usepackage{amssymb,amsthm,mathtools,booktabs,array,xcolor,fancyhdr}
+\usepackage[unicode,colorlinks,bookmarksnumbered,hypertexnames=false]{hyperref}
+\definecolor{navy}{RGB}{19,49,70}
+\definecolor{lake}{RGB}{11,83,100}
+\hypersetup{linkcolor=lake,citecolor=lake,urlcolor=lake,
+ pdftitle={Projected Monopole Identities, Vanishing Stabilization Counts, and Critical Yamabe Obstructions on Exotic Four-Manifolds},
+ pdfauthor={Haozun Huang},pdfsubject={Geometric topology and differential geometry},
+ pdfkeywords={monopole degree, projective twists, stabilization, smooth four-manifolds, Yamabe invariant, skein width}}
+\urlstyle{same}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[LE,RO]{\small\thepage}
+\fancyhead[CE]{\small\scshape Haozun Huang}
+\fancyhead[CO]{\small\scshape Monopole counts and critical Yamabe obstructions}
+\renewcommand{\headrulewidth}{.28pt}
+\setlength{\emergencystretch}{1.5em}
+\setlength{\parindent}{1.25em}
+\setcounter{tocdepth}{1}
+\setcounter{secnumdepth}{2}
+\allowdisplaybreaks[1]
+\raggedbottom
+\clubpenalty=6500 \widowpenalty=6500 \displaywidowpenalty=6500
+\newtheorem{major}{Theorem}
+\renewcommand{\themajor}{\Alph{major}}
+\newtheorem{thm}{Theorem}[section]
+\newtheorem{lem}[thm]{Lemma}
+\newtheorem{cor}[thm]{Corollary}
+\newtheorem{prop}[thm]{Proposition}
+\theoremstyle{definition}
+\newtheorem{ex}[thm]{Example}
+\theoremstyle{remark}
+\newtheorem{rem}[thm]{Remark}
+\numberwithin{equation}{section}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\C}{\mathbb C}
+\newcommand{\N}{\mathbb N}
+\newcommand{\F}{\mathbb F}
+\newcommand{\CP}{\mathbb{CP}}
+\newcommand{\CPb}{\overline{\mathbb{CP}}{}^2}
+\newcommand{\SO}{\mathrm{SO}}
+\newcommand{\SU}{\mathrm{SU}}
+% Scale the embedded Type 1 extension family in scripts as well.
+\DeclareFontShape{OMX}{cmex}{m}{n}{<->cmex10}{}
+\newcommand{\Ric}{\operatorname{Ric}}
+\newcommand{\Rm}{\operatorname{Rm}}
+\newcommand{\id}{\operatorname{id}}
+\newcommand{\vol}{\operatorname{vol}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\ev}{\operatorname{ev}}
+\newcommand{\defect}{\delta}
+\newcommand{\cO}{\mathcal O}
+\newcommand{\cS}{\mathcal S}
+\newcommand{\cR}{\mathcal R}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\dd}{\,d}
+\newcommand{\commit}{25d68c071b4859f800ddbe07a3d51f37830104d2}
+\newcommand{\oaipaper}[2]{\href{https://github.com/openai/math/blob/\commit/preprints/#1-December-4-2026/paper.pdf}{\emph{#2}}}
+\begin{document}
+\thispagestyle{plain}
+\pdfbookmark[1]{Title and abstract}{title}
+\begin{center}
+{\Large\bfseries\color{navy}Projected Monopole Identities, Vanishing\\[3pt]
+Stabilization Counts, and Critical Yamabe\\[3pt]
+Obstructions on Exotic Four-Manifolds\par}
+\vspace{12pt}
+{\large Haozun Huang}\par
+\vspace{4pt}
+{\small\href{https://orcid.org/0009-0001-3656-0400}{ORCID 0009-0001-3656-0400}
+\quad$\cdot$\quad 22 December 2026\quad$\cdot$\quad Version 1.0.0}
+\end{center}
+\begin{abstract}
+\noindent
+Let $E$ be the crossed homotopy four-sphere of OpenAI and let $Q=S^2\times S^2$.
+We project the curvature identity for an Airy monopole perpendicular to the spin action. The resulting estimate separates the triplet charge from the scalar energy threshold without a bound on Riemann curvature.
+On $mE\#h(-E)\#rQ$ with $3m+2h<3(1+r)$, one metric excludes ordinary solutions in every compatible projective sector at any index-zero charge or any coordinatewise smaller charge. At $m=1+r$, $h=0$, $r>0$, only one lifted charge remains. Its signed count vanishes on a sequence of long-neck metrics. The proof detects an obstruction on a single product summand by testing both ruling periods.
+We construct a common complete K\"ahler--Einstein core for the knot-bar spheres, reduce their forward count modulo three to relative degrees, and derive a signed affine formula for negative blowups using Goel's comparison theorem.
+On $E\#(-E)$ we obtain a strict Yamabe gap under noncollapse and uniformly absolutely continuous $L^{2,1}$ Ricci control. A scalar-normalized neck with a negative Euler atom exhibits the obstruction at the bare $L^2$ exponent.
+\end{abstract}
+\medskip
+{\small\noindent\textit{2020 Mathematics Subject Classification.}
+Primary 57R57, 53C21. Secondary 57R55, 57K40, 58J05.\par}
+{\small\noindent\textit{Keywords.} Exotic four-manifolds, monopole degree, stabilization, projective twists, skein width, Yamabe invariant, harmonic radius.\par}
+{\small\tableofcontents}
+\input{introduction}
+\input{projection}
+\input{necks}
+\input{balanced}
+\input{knots}
+\input{blowups}
+\input{axes}
+\input{critical}
+\input{examples}
+\input{references}
+\end{document}

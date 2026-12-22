@@ -1,0 +1,18 @@
+Copyright (c) 2026 Haozun Huang
+
+The paper, PDF, LaTeX sources and original documentation are licensed under
+Creative Commons Attribution 4.0 International (SPDX-License-Identifier: CC-BY-4.0).
+https://creativecommons.org/licenses/by/4.0/
+The full license is in licenses/CC-BY-4.0.txt.
+
+The Python programs are licensed under the MIT License (SPDX-License-Identifier: MIT).
+The full notice and terms are in licenses/MIT.txt.
+
+The unmodified schema in scripts/cff-1.2.0.schema.json is part of Citation File
+Format 1.2.0 by Stephan Druskat, Jurriaan H. Spaaks, Neil Chue Hong, Robert
+Haines, James Baker, Spencer Bliven, Egon Willighagen, David Pérez-Suárez and
+Alexander Konovalov. It retains its own CC BY 4.0 license.
+https://doi.org/10.5281/zenodo.5171937
+https://github.com/citation-file-format/citation-file-format/blob/1.2.0/schema.json
+
+Cited articles and third-party software remain subject to their own terms.

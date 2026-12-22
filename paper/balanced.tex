@@ -1,0 +1,71 @@
+\section{The signed count at balance}\label{balanced}
+
+The framed index surplus of $m$ isolated sphere solutions is $12(m-1)$ and the flat product pieces have $12r$ harmonic obstruction dimensions. Dimension matching cannot determine the count. We give a direct Fredholm deformation that tests \emph{one} obstructed direction. It requires no parametrization by relative frames, no regularity of limiting solutions, and no assertion that a formal obstruction bundle captures every end.
+We prove the second part of Theorem~\ref{B}. We will use a curvature source in a homotopy of Fredholm sections at a fixed closed endpoint. No invariance under varying chambers on a positive-$b^+$ manifold is used.
+
+\subsection{A product leaf and its source}
+
+Connect the vertices in a tree. Take one $Q$ as a leaf. Fix its metric with one round end, scalar curvature nonnegative and strictly positive on a fixed interior ball $B$. It can be chosen conformal to the complement of a point in a fixed smooth metric $h$ on $Q$. Here are details to arrange these requirements together. On each two-sphere take a nonnegatively curved rotational metric, flat on a disk, positively curved just beyond it, obtained by a concave radius function with initial derivative one and reflected across the equator. The product is Euclidean on a smaller product of flat disks. Use identical spheres, with maximal flat disk radius $a$ small. In normal product coordinates use $1+\delta\chi(r)/r$, with $\chi=1$ through radius $2a$, vanishing beyond $3a$, and $r$ the distance to the center. Choose the rotational profiles to have bounded curvature independent of small $a$, for example solve $f''=-\kappa f$ with $\kappa=0$ to $a$, smoothly increasing to $1$ by $1.2a$, then constant to the equator. For $r\le2a$, $\Delta r=3/r+O(r)$, so $\Delta(1/r)<0$. On the cutoff annulus at least one component is outside radius $1.2a$ and the scalar curvature is bounded below. For small fixed $\delta>0$ the scalar change formula gives nonnegative scalar curvature everywhere. Cut to an exact round end deep in the flat region as in \S\ref{necks}, keeping the metric conformal to $h$ there. Rescale to unit neck size. Fix a smooth $h$-self-dual harmonic form $\omega$ nonzero on $B$, for instance the normalized sum of the two area forms. This form is also self-dual on the cylindrical metric. Choose $0\le\chi_B\in C_c^\infty(B)$ nonzero.
+
+Take $t_j\downarrow0$, all other vertices prepared with $S_v/c$ differing by $o(t_j^2)$ from their limiting budgets, using individual constant rescalings to unit ends. Include on the first forward vertex a fixed interior Einstein ball away from all preparations, with center $p$ and unit K\"ahler direction $\alpha$ in its original scale. Use round necks of lengths $\ge t_j^{-12}$. The ordinary equations are invariant under constant metric rescaling with spinor weight $-1$. All tests at $p$ refer to the original scale. Geometry on the distinguished $Q$ is fixed.
+
+For a configuration evaluate $v=\mu_A(\psi)(\alpha)$ at $p$, a vector in the first adjoint bundle. Replace it by $v/(1+|v|^2)^{1/2}$. Transport this vector by its connection along a fixed smooth path from $p$ to the center of $B$ and then along coordinate radii to $x\in B$. Denote the resulting field by $V(x)$. Define the deformation, $0\le\tau\le t_j$, by
+\begin{equation}\label{transport}
+ D_A\psi=0,\quad F^+=\mu(\psi)+\xi,\qquad
+ \xi_A=\tau\chi_B\omega\otimes V,\quad \xi_B=\xi_C=\xi_D=0 .
+\end{equation}
+Here $B$ in $\xi_B$ denotes the second doublet. Transport makes this prescription gauge equivariant. We only use preservation of norm on the long path.
+
+\subsection{Estimates along the entire homotopy}
+
+The identity $2\langle F^+,\mu\rangle=|F^+|^2+|\mu|^2-|\xi|^2$ is useful. At $q_b$ the integrated Dirac formula gives exactly
+\begin{equation}\label{source}
+ S-3mc+\|\xi\|_2^2 =
+  \|F^-\|_2^2+\mathcal G/2+\int\left(eu^2+\frac{(u-3s^-/2)^2}{24}+\frac{s^+u}{8}\right).
+\end{equation}
+A lower charge adds $c\sum_i(q_{b,i}-q_i)$ to the right. The left hand side is $O(t_j^2)$, so no strictly lower lifted solution can occur. In particular all curvature energies and $\int u^2$ are bounded, and $\mathcal G,\|F^-\|_2^2=O(t_j^2)$. The scalar defect makes $\int u^2=o(1)$ on the product pieces, and makes $u\to6$ in $L^2$ on every fixed original Einstein ball.
+
+We spell out the local compactness being used. On fixed interior balls the pointwise Dirac square gives $\Delta u\ge-C u$ with the divergence Laplacian, by $|\mu|\le C u$ and the uniform bound for the source there. Interior subsolution estimates bound $u$ by its local $L^2$ norm on a slightly larger ball. Thus $F^+$ is locally bounded and tends uniformly to zero on compact subsets of the punctured product leaf. Full curvature is small on sufficiently small balls by \eqref{source}. In small-energy Coulomb gauges \cite{Uhl} one has the $W^{1,2}$ bound by the $L^2$ curvature. The elliptic system for a gauge potential $a$ has $d^*a=0$, $d^+a=F^+-(a\wedge a)^+$. On an interior cutoff, the nonlinear term is absorbed using small $\|a\|_4$ and $W^{1,p}\subset L^{4p/(4-p)}$ for $2<p<4$. One may first take $p=3$, obtaining $a\in L^{12}$, then $p=6$ on a smaller ball. The estimates apply to smooth fields or by elliptic regularization in the small Coulomb slice. The Dirac equation now gives the corresponding interior spinor estimates. On the product leaf these gauges converge to flat gauges in $C^0$ on compact subballs, since both the local full $L^2$ curvature and $F^+$ in $L^\infty$ tend to zero. Transition functions have a convergent subsequence on smaller overlaps by their first-order equation. Where the source vanishes, ordinary smooth interior bootstrapping applies. Compare \cite[\S6]{Y}.
+
+On a fixed forward Einstein ball the limits are parallel solutions of norm squared six, with minimal moment. In particular $|v|$ at $p$ stays uniformly away from zero. Indeed parallelism gives $(F_{S^+}^++\rho_*(\mu))\psi=0$. The minimizing spinor has injective infinitesimal gauge action by the Gram estimate in \S\ref{projection}. Spin curvature on a K\"ahler--Einstein surface vanishes in the two self-dual directions orthogonal to $\alpha$. Thus the moment is supported on $\alpha$. In the complex K\"ahler frame the complex moment vanishes and the squared length of the real K\"ahler moment is $2|\mu|^2=3$, equal to that of the independent complex spinor by \cite[\S2]{Y}. The shell lemma \cite[Lemma~5.1]{Y} gives the canonical orbit. Its three doublet moments have equal nonzero lengths. Consequently $\inf_{B}|V|\ge b>0$ on all solutions for large $j$, by contradiction along a subsequence. In particular the $D$ marginal is full rank somewhere. This uses convergence at a \emph{fixed} point in the chosen piece.
+
+The local signed contributions in each doublet on each sphere vertex are still one. Indeed choose small bands as in Lemma~\ref{localcharge}. The self-dual energy on the product pieces is $o(1)$ since $\xi=O(t_j)$ in $L^2$ and $\int u^2=o(1)$ there. On each forward piece the scalar defect and moment defect imply that its total self-dual energy tends to $3c$. For each doublet, exhausting the Einstein core gives limiting energy at least $c$, since the canonical orbit on every fixed ball has density $1/2$ and core volume $8\pi^2$. All three limits equal $c$. Lemma~\ref{finite} therefore proves effective freeness throughout \eqref{transport}.
+
+\subsection{The limiting curvature and its two periods}
+
+Suppose there are solutions with $\tau=t_j$ on a subsequence. Put a cut in the middle half of the neck adjacent to the distinguished leaf. On some unit band the integral of $|\nabla_A\psi|^2+u^2+|F|^2$ is $O(t_j^{12})$ by averaging. Choose a slice there with the same order of tangential curvature energy. For a cutoff equal to one on the leaf and zero across the band, the integrated Dirac formula has error $O(t_j^9)$ from $\|\nabla_A\psi\|_2\|\psi\|_2$ on that band. On the leaf and this neck $s\ge0$ and on the compact source support $s$ has a positive minimum. Thus $4|\langle\xi,\mu\rangle|\le C t_j u$ is absorbed by $su/4$ there. We obtain
+\[
+  \int_{\text{leaf to slice}}|\mu|^2=o(t_j^2).
+\]
+Moving the cutoff to the slice costs $O(t_j^{12})$ since $|\mu|^2\le C u^2$. In fact this conclusion needs no transgression estimate. Together with \eqref{source} it gives $\int_{\text{leaf to slice}}|F|^2=O(t_j^2)$.
+
+On compact sets of $Q\setminus\{o\}$, with $o$ the puncture, take the flat limits of the local gauges from the preceding subsection. The limit flat bundle has a parallel frame since this punctured manifold is simply connected. Use a diagonal subsequence on a compact exhaustion. The first curvature divided by $t_j$ has a weak local $L^2$ limit $P$ in these gauges. Limit transitions are constant, so in the parallel frame it is a vector-valued two-form. Conformal invariance and the last uniform energy bound give $P\in L^2(Q,h)$. The Bianchi identity implies $dP=0$ off $o$, since the connections tend uniformly to zero locally. It holds over $o$ as well by applying cutoffs with $\|d\chi_\epsilon\|_2=O(\epsilon)$ in the smooth metric. There is no assertion of a uniform gauge estimate at the tip of the long cylinder.
+
+Choose $B$ initially inside one such small coordinate patch, or cover its compact closure by finitely many patches. In these gauges the radial transports converge to parallel transport, uniformly by the ODE and uniform convergence of the connection forms. After taking a subsequence the incoming vectors converge to a constant vector $v_\infty$ in the parallel frame with $|v_\infty|\ge b$. The curvature equation yields
+\[
+  P^+=\chi_B\omega\otimes v_\infty .
+\]
+To contradict this identity we show directly that both periods vanish. Weak $L^2$ convergence alone would not justify restricting curvature to a ruling sphere.
+
+\begin{lem}\label{periods}
+The weak limit $P$ has trivial cohomology class on $Q$.
+\end{lem}
+\begin{proof}
+Take two compact tubular patches of ruling spheres avoiding $o$. On a neighborhood of either patch the local gauges can be assembled in a frame with connection $a_j\to0$ uniformly. In fact choose the limiting parallel frame, align local frames by the limiting constants, then average these frames with a fixed partition of unity and orthonormalize. Transition functions approach the identity in $C^1$ by their first-order equation. On a slightly smaller connected tubular patch diffeomorphic to $S^2\times D^2$, put this small connection in Coulomb gauge with zero normal component. To justify the needed quantitative bound, first use the Neumann implicit function theorem at the trivial connection in $L^p$, $p>4$, for gauge logarithms in mean-zero $W^{1,p}$. The weak divergence equation with normal condition pairs the transformed connection with gradients, and its derivative is the invertible mean-zero Neumann form. This gives a gauge tending uniformly to the identity and a potential tending to zero in $L^p$. The usual div--curl estimate with absolute boundary condition and $H^1(S^2\times D^2;\mathbb R)=0$ gives
+\[
+   \|a_j\|_{W^{1,2}}\le C(\|F_j\|_2+\|a_j\|_4^2)=O(t_j)
+\]
+after absorption. The estimate applies since $a_j\in L^p$ and its exterior derivative is in $L^2$ (or by smooth Neumann regularity). Hence $P$ is exact there as a weak limit of $d(a_j/t_j)$, the quadratic term vanishing in $L^2$. Equivalently its pairing with a closed compactly supported Thom form of the ruling is zero. The two rulings generate $H_2(Q)$, so $[P]=0$ by de Rham duality for currents.
+\end{proof}
+Since $\omega$ is closed we obtain the contradiction
+\[
+             0=\int_Q P\wedge\omega
+                  =v_\infty \int_B\chi_B|\omega|_h^2\,dV_h\ne0 .
+\]
+This proves emptiness at $\tau=t_j$ for all sufficiently large $j$.
+
+\subsection{Degree transport}
+
+For fixed sufficiently large $j$, take $W^{1,p}$ configurations and $W^{2,p}$ gauges with $p>4$, and $L^p$ equations. The evaluation, transport and smooth bounded normalization in \eqref{transport} define a smooth compact perturbation on bounded configuration sets by the compact inclusion in $C^0$, smooth dependence of the path ODE, and the cutoff. Its derivative is compact, including on slices. No estimates uniform in $j$ for the length of the path are necessary. The gauge-fixed index remains zero. Gauge orientability follows from the determinant argument of \cite[\S2]{D} since $H^3=0$, the bundles trivialize on the three-dimensional spine off a ball, and the four Dynkin indices are even. Fix either orientation.
+
+Compactness for the \emph{whole interval at fixed $j$} follows from a scalar maximum bound (the quartic term dominates the bounded source times $u$), \eqref{source} with total anti-self-dual energy below the small-energy constant, and the interior gauge estimates above. Small balls may depend on $j$. Extract local uniform limits and transition functions, identify bundles by averaging close frames as in Lemma~\ref{periods}, and pass to the transport term by uniform convergence. The first-order elliptic equations in gauges upgrade convergence to $W^{1,p}$ by interior estimates since the right sides now converge uniformly. Higher regularity follows by the radial ODE in the ball, the transported incoming vector being a constant parameter. In particular there is no bubble on the path. The effective free quotient has ordinary local slices. A finite stabilization near this compact zero set and a transverse perturbation relative to the empty end give the oriented Fredholm cobordism as in \cite[\S4]{D}. Its other boundary has signed count zero. This also gives zero on any open and closed portion of this compact cobordism, using a disjoint isolating neighborhood. This completes the proof of Theorem~\ref{B}.

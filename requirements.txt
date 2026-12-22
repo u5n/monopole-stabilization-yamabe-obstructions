@@ -1,0 +1,5 @@
+# Versions used to validate the release with Python 3.13.18
+sympy==1.14.0
+PyMuPDF==1.28.2
+PyYAML==6.0.3
+jsonschema==4.26.0

@@ -1,0 +1,4 @@
+# Preserve the bytes covered by the release manifest on all platforms.
+* -text
+*.pdf binary
+*.zip binary

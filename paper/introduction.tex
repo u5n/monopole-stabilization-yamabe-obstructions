@@ -1,0 +1,103 @@
+\section{Introduction}\label{intro}
+
+Let $E$ denote the oriented crossed filling of \cite[Theorem~4.1]{Y}.
+The Airy monopole degree detects $E$ and vanishes on $-E$. Both orientations of
+\[
+                         H=E\#(-E)
+\]
+have nonzero degree \cite[Theorems A and B]{Huang}. What happens to this obstruction after adding a hyperbolic plane to the intersection form? There are two difficulties. A product summand contributes a positive direction to the intersection form, so even a flat connection there has an obstruction space. Moreover the spin representation permits gauge bundles with fractional charges. Restricting to integral charges could miss a monopole obstruction at a smaller curvature cost.
+
+We study these questions for $Q=S^2\times S^2$ and for the negative projective plane. The difference between them appears already in the local calculation on the positive scalar curvature summand. On $Q$ a single harmonic period kills the balanced signed count. On $\CPb$ the minimal framed count computed by Goel has absolute value six \cite[Theorem~5.3]{G}. The contrast persists after summing with homotopy spheres.
+
+\subsection{The charge and its scalar cost}
+
+Use the real spinor representation with three fundamental doublets $A,B,C$ and an adjoint triplet $D$ of \cite[\S2]{D}. The ordinary equations are
+\begin{equation}\label{ordinary}
+                    D_A\psi=0,\qquad F_A^+=\mu(\psi).
+\end{equation}
+The subscript on $D_A$ denotes the entire connection. We label an adjoint bundle $V_i$ by $w_i=w_2(V_i)$ and $q_i=-p_1(V_i)[M]/4$. Its charge is the second Chern number when it lifts. The four bundles are compatible if
+$w_A+w_B+w_C=w_2(TM)$, with $w_D$ arbitrary. Order the charges coordinatewise within each sector. We write
+\[
+ c=4\pi^2,\qquad S(g)=\frac3{32}\int_M(s_g^-)^2\,dV_g,\qquad
+ n(q)=\sum_i(-q_i)_+,\qquad \beta=8\sqrt2\,\pi ,
+\]
+where $s^-=\max\{-s,0\}$. A solution costs at least $cn$ in $S$. The equality problem for this estimate has two independent features, the distribution of curvature among the four factors and the geometry of the spin connection.
+
+\begin{major}[Projection and symmetry]\label{A}
+Every ordinary solution satisfies
+\[
+ S/c\ge(3+1/936)(-q_D)_+ .
+\]
+For integral charges with $3\nmid n$ one has $S/c>n+1/(1250n)$. In any compatible sector a solution with a positive-dimensional stabilizer satisfies $S/c\ge23n/20$.
+\end{major}
+
+The projection in the proof is taken in the spinor fiber. It removes the full spin-curvature term before integration by parts. The resulting test is Lipschitz even where $\psi$ vanishes. The same argument with a cutoff in the curvature equation enlarges the affine range for a simultaneous polynomial degree to individual generators with
+\[
+              \cR(P):=\inf_g\int_P(s_g^-)^2\,dV_g
+                     <\frac{128\pi^2}{3}(4+1/5000).
+\]
+Only the spin rational homology sphere theory is used for that application.
+
+\subsection{The balanced endpoint}
+
+Write $M_{m,h,r}=mE\#h(-E)\#rQ$, using nonnegative multiplicities and taking the empty sum to be $S^4$. On this manifold the unframed real index is
+\[
+               -12(1+r)-4(q_A+q_B+q_C)-24q_D.
+\]
+An endpoint count means the signed Fredholm degree of a compact zero set on the effectively free gauge quotient. Empty lower charges will be verified separately.
+
+\begin{major}[Stabilization]\label{B}
+If $3m+2h<3(1+r)$, a single metric on $M_{m,h,r}$ excludes ordinary solutions at every index-zero charge and every charge below one, simultaneously in all compatible sectors. In particular this holds on $E\#Q$ and in both orientations on $H\#Q$.
+
+Suppose $m=1+r$, $r\ge1$, $h=0$. There are long-neck metrics with negative scalar energy tending to $128m\pi^2$ for which the only possible charge in the same test is
+\[
+                       q_b=(-m,-m,-m,0).
+\]
+Every surviving bundle lifts. At $q_b$ the ordinary zero set is compact and effectively free and its signed degree is zero.
+\end{major}
+
+For $2E\#Q$ the relative frames have dimension twelve, exactly the dimension of the flat obstruction on the product. A dimension count leaves the degree undetermined. We use a gauge-equivariant perturbation directed by the first doublet moment at a point of the Einstein core. Bianchi gives a closed limiting curvature on $Q$. The essential step in \S\ref{balanced} is to recover \emph{both} ruling periods in local gauges before testing the obstruction. A zero signed count allows solutions of opposite local signs. We make no assumption of a polynomial degree for manifolds with positive $b^+$.
+
+On the surface side, the ordinary-image skein width vanishes after one such stabilization by the positive trace theorem of Ren--Willis \cite[Theorem~1.4]{RW}. Sullivan--Zhang \cite{SZ} calculate the product example. This conclusion concerns the ordinary images in the filtration of \cite{S}. The marked cyclic-cover constructions of \cite{K} carry additional data.
+
+\subsection{Knot bars and blowups}
+
+Let $X(K_0,K_1)$ be the base-then-fiber oriented sphere of \cite[Proposition~2.3]{X}. We use $X_i$ for the prime-selected spheres of \cite[Theorem~1.3]{M}. For an oriented homotopy sphere $P$, $\nu(P)$ denotes a degree of \cite[Theorem~4.1]{D}. The charge $q_*=(-1,-1,-1,0)$ has index zero on such a sphere. An endpoint (a metric and equations, possibly including a zeroth-order Dirac term as in \cite[\S4]{D}) is clean when its moduli space there is compact with trivial effective isotropy and every strictly lower charge is empty. All choices of degree agree with its signed count.
+
+\begin{major}[The core and the sign of a blowup]\label{C}
+Every $X=X(K_0,K_1)$ has a clean ordinary endpoint and
+\[
+                  Y(X)\ge-\beta,\qquad \nu(-X)=0.
+\]
+All these spheres have the same open negative K\"ahler--Einstein core of volume $8\pi^2$ at $\Ric=-g$. The forward degree modulo three is a signed sum of relative degrees of the filling as specified in \S\ref{relative}. Each copy of $E$ or $-E$ in Theorem~\ref{B} may be replaced by the corresponding orientation of a knot-bar sphere.
+
+Using the non-spin comparison law of \cite[\S4.3]{G}, for $1\le k\le3$ the signed triple-twist evaluation of a negative $k$-fold blowup of an ordered sum of spheres $P_i$ admitting clean endpoints and satisfying $\cR(P_i)<512\pi^2/3$ is the sum of their degrees multiplied by a fixed factor of magnitude $6^k$. In particular there are no exceptional positive multiplicities of $E$ in the ordinary existence statement of \cite[Theorem~6.3]{G}, and
+\[
+                         E\#\CPb\not\cong E\#\CP^2
+\]
+even as unoriented manifolds.
+\end{major}
+
+The blowup formula, including a spun lens factor, is stated with its precise energy range in \S\ref{blowups}. Goel already established exoticness and all-pairs distinction for the corresponding powers of $E$. Akhmedov--Park \cite[Theorem~1]{AP} give a different obstruction for the selected $X_i$. Baykur's standard subfamily \cite[Theorem A]{Bay} shows that a universal core cannot by itself force a nonzero count. We give a two-generator alternative in the oriented monoid and quantify the cost of absorption even for a vanishing vacuum.
+
+\subsection{Two orientations on one metric}
+
+The Yamabe constant $Y(M,[g])$ is the infimum of the normalized total scalar curvature in a conformal class, and $Y(M)$ is its supremum over classes. The two nonzero degrees on $H$ give $Y(H)\le-\beta$. Write $g$ for each class's Yamabe metric normalized to $s=-4$ and set
+\[
+ \delta=S-3c=\tfrac32(\vol_gH-8\pi^2),\qquad
+ \lambda=\max_{\pm}\lambda_{\min}
+       \left(\nabla^*\nabla\big|_{\operatorname{Sym}^2_0\Lambda^\pm}\right).
+\]
+Then $Y(H,[g])=-(\beta^2+32\delta/3)^{1/2}$.
+
+\begin{major}[Critical Yamabe limits]\label{D}
+For every such metric
+\[
+                  \delta\ge\frac{64\pi^2/3}{1900+24300/\lambda}.
+\]
+There is a uniform positive lower bound on $\delta$ under fixed lower volume ratios at small scales and uniformly bounded, uniformly absolutely continuous $L^{2,1}$ Ricci norms. It suffices to bound $\int|\Ric|^2\log^\alpha(e+|\Ric|)$ for any fixed $\alpha>1$.
+
+A separate obstruction without a Ricci hypothesis holds under local ellipticity, first-derivative and area bounds away from a graph or finitely many disjoint embedded two-spheres, as in Theorem~\ref{weak}. For surfaces of higher genus a normal disk estimate suffices.
+\end{major}
+
+The two solutions force a local product on regular limits. The critical issue is recovering the signed Euler measure. Section~\ref{critical} proves an endpoint volume comparison and a harmonic radius estimate. Section~\ref{examples} gives three boundary examples, including a sequence on $H$ with scalar curvature $-4$ and a negative Euler atom.

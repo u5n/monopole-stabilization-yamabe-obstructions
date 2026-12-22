@@ -1,0 +1,74 @@
+\section{Three limits of the obstructions}\label{examples}
+
+\subsection{A product cusp on the standard sphere}\label{cusp}
+
+We first realize the scalar normalization, the complete $\mathbb H^2\times\mathbb H^2$ local geometry, the limiting volume and both small eigenvalues on the standard sphere. These are negative conformal classes on $S^4$.
+
+Take complete curvature $-1$ metrics on the three- and four-punctured spheres $A,B$. Their areas are $2\pi,4\pi$. Truncate each cusp where its radius tends to zero. Fill all three ends of $A$ by small disks and three ends of $B$ by small disks. The remaining end of $B$ is flattened to a product circle. This gives $S^2\times D^2$. Attach $D^3\times S^1$ in the product marking. The result is $\partial(D^3\times D^2)=S^4$ after rounding.
+
+Here are metric details to control the total negative energy. In $dt^2+f(t)^2d\theta^2$ at a cusp of radius $\epsilon$, continue $f=\epsilon e^{-t}$ near $t=0$. Arrange $f''\le f$, $f'=-1$ near the tip, and reach zero with a linear terminal segment. For example take $f''=\chi(t)f$ on a short fixed interval with $\chi$ decreasing smoothly from one to zero, so $f$ remains comparable to $\epsilon$ and its negative slope is $O(\epsilon)$. Then on an interval of length at most $f/4$ at its start apply a smooth nonpositive bump for $f''$ with integral $-1-f'_{\rm start}$. Continue linearly. This costs area $O(\epsilon)$ and curvature is at least $-1$. Flattening the last $B$ cusp by a fixed cutoff of the exponent to a constant costs $O(\epsilon_B)$ area with bounded curvature. For each fixed capped $A$ extend its metric over $D^3$ with product boundary collar. Take the final $B$ circle so small that the product of its length with both the volume and the squared negative scalar integral of this extension tends to zero. This diagonal choice is possible without uniform control of the extension. The resulting metrics $\hat g_j$ equal the product on exhausting truncations with volume tending to $8\pi^2$ there, and all remaining volume and negative scalar energy tend to zero.
+
+By H\"older the class constants have liminf at least $-\beta$. For the other direction use functions equal to one on larger compact product cores, cutting off over fixed logarithmic cusp bands of vanishing volume. Their Dirichlet cost tends to zero and their quotients tend to $-4\sqrt{8\pi^2}=-\beta$. Let $g_j=u_j^2\hat g_j$ be the Yamabe representatives with $s=-4$. Then $\int u_j^4\to8\pi^2$ and the conformal equation implies
+\[
+ \int\big(s_{\hat g_j}^- -4u_j^2\big)^2
+ \le \int (s_{\hat g_j}^-)^2-16\int u_j^4\longrightarrow0 .
+\]
+Indeed $-\int s_{\hat g_j}u_j^2=4\int u_j^4+6\int|du_j|^2$. On each fixed product ball $u_j\to1$ in $L^4$. Interior convergence is smooth. There $\Delta u_j=(2/3)(u_j^3-u_j)$ in the divergence convention, so $\Delta u_j\ge-2u_j/3$ and the local subsolution estimate bounds the supremum on smaller balls by the local $L^2$ norm. Elliptic bootstrapping finishes the argument.
+
+In particular both parallel product projectors, cut off on the product and transferred on each compact set, give Rayleigh quotients tending to zero by a diagonal choice. One can first project to the moving self-dual and anti-self-dual bundles, which in fact agree conformally. Uniform noncollapse fails by taking points far down a single cusp and then $j$ sufficiently large that a fixed-radius neighborhood is still in the approximated product. Such balls have arbitrarily small volume. The Euler density on the core has integral tending in the exhaustion to $16\pi^2$ and the signature density vanishes. Thus simply adding the two Weyl budgets, or invoking simple connectivity before ruling out collapsed ends, would give a false obstruction. The example does not claim bounded integral Ricci curvature for these representatives.
+
+It also shows where the parametrized argument of Theorem~\ref{weak} can fail. In the join description $S^4\subset\mathbb R^3\oplus\mathbb R^2$ put $r=|x|$ in the first factor. Identify the open product with the region parametrized by $(x/|x|,y)\in S^2\times\operatorname{int}D^2$ away from deleted loci, taking the outer $B$ cusp towards $r=0$. On a fixed compact patch of $A$ the limiting product dominates a fixed positive metric in both $A$ directions. The round reference metric there scales these two directions by $r^2$. Hence the product of the two largest relative eigenvalues is at least $C r^{-4}$, while the reference volume has factor comparable to $r^2dr$. Its integral diverges at the residual circle. This verifies the loss of the area hypothesis in this natural parametrization.
+
+\subsection{A torus with nontrivial meridian signs}
+
+Take two unit round spheres with equatorial reflections $\rho_1,\rho_2$ and divide their product by $(\rho_1,\rho_2)$. The fixed set upstairs is a torus. Topologically the quotient is the double of $D^2\times D^2$ along its full boundary, since the four products of hemispheres occur in two opposite pairs glued on both faces. Hence it is a topological four-sphere. Near the fixed torus use signed distances to the two equators as a global normal coordinate $z$. In the quotient choose the smooth disk coordinate $|z|e^{2i\arg z}$. Away from the torus this is a smooth chart change and defines a smoothing of the sphere. No uniqueness assertion about that smoothing is needed.
+
+Off the torus the descended metric is locally the product. The two sums and differences of the factor area forms give parallel unoriented axes, one in each chirality. Each form changes sign under the deck transformation, so the sign on a meridian is nontrivial. In the chosen quotient chart the normal metric has radial part $dr^2$ and angular part $r^2d\theta^2/4$, and both tangential metric factors are uniformly comparable to their equatorial values. Even the weighted bound \eqref{warea} holds relative to a smooth background in this chart. The sign cover on the complement is the original product off the torus. Its topological branched completion has $b_2=2$ and carries both area classes. This is an actual counterexample to eliminating the torus sign using only the capacity, area and parallel-line hypotheses. Its curvature is positive on each factor. It supplies no negative Yamabe endpoint on $H$.
+
+\subsection{A negative Euler atom at bounded curvature energy}
+
+We now construct scalar $-4$ Yamabe metrics on the same smooth $H$ with noncollapse, bounded diameter and bounded full curvature energy but a negative Euler atom. This sequence stays away from the limiting volume of Theorem~\ref{D}.
+
+Start with fixed smooth metrics of scalar $-4$ on $H$ and $S^4$. On $H$ use a Yamabe metric. On $S^4$ use any negative class, for instance one of \S\ref{cusp}. In each take normal coordinates at a point. For $0<\epsilon\ll1$, put $\rho=\sqrt\epsilon$. Outside $2\rho$ keep the metrics. Between $\epsilon$ and $\rho$ on both sides use
+\[
+  (1+\epsilon^2/r^2)^2 (dr^2+r^2g_{S^3}).
+\]
+Join at $r=\epsilon$ by inversion $r\mapsto\epsilon^2/r$ with an appropriate angular isometry. Use the ordinary connected-sum marking, so the manifold remains $H$. On each transition annulus interpolate with a smooth scaled cutoff. The two metrics differ by $O(\rho^2)$, their first derivatives by $O(\rho)$ and second by $O(1)$ there. Thus the scalar errors $s+4$ are uniformly bounded and supported on volume $O(\rho^4)$, since the displayed neck is scalar flat by the harmonic conformal factor. The transition full energy tends to zero.
+
+With $x=r-\epsilon^2/r$ the complete two-ended model is
+\[
+  dx^2+(x^2+4\epsilon^2)g_{S^3}.
+\]
+Write $a=2\epsilon$. The radial and tangential sectional curvatures are $-a^2/(x^2+a^2)^2$ and its negative. The model is conformally flat and
+\[
+ \int|\operatorname{Ric}_0|^2
+   = 24\pi^2 a^4\int_{\mathbb R}(x^2+a^2)^{-5/2}\,dx=32\pi^2 .
+\]
+The truncated interval exhausts the rescaled line. The neck gives the signed Euler atom $-16\pi^2$, exactly the change from the two Euler integrals to that of their connected sum. Its full energy stays bounded and its Ricci norm is invariant under rescaling. It violates every positive log improvement.
+
+For completeness the scalar normalization can be imposed exactly. Call the joined metric $\hat g$. Its diameter is uniformly bounded. It has a uniform Sobolev estimate $\|v\|_4^2\le C(\|dv\|_2^2+\|v\|_2^2)$. On each half the annuli are uniformly comparable to Euclidean ones outside a hole of radius $\epsilon$. Extend into that hole by the rescaled fixed Lipschitz-annulus extension on $1<r<2$, first subtracting and then restoring its average. Poincar\'e controls the gradient by the annular gradient with no inverse-radius loss, and the squared $L^2$ cost is bounded by a constant times the annular squared norm plus $\epsilon^2$ times the squared gradient. Apply the fixed background estimates on the two closed manifolds and add. This also yields uniform ball noncollapse.
+
+Use the divergence Laplacian and $L=-6\Delta_{\hat g}+8$. Its inverse is uniformly bounded $L^p\to L^\infty$ for fixed $p>2$. Indeed for $Lw=f$ test by $(w-k)_+$, $k\ge0$. The Sobolev inequality gives $\|(w-k)_+\|_4\le C\|f\|_p|\{w>k\}|^{3/4-1/p}$. At level $h>k$ this yields a recursion for the superlevel volume with power $3-4/p>1$ and factor $(C\|f\|_p/(h-k))^4$. Iteration at geometrically spaced levels $k_i=K(1-2^{-i})$ with $K$ a sufficiently large multiple of $\|f\|_p$ gives the bound, using the uniform total volume. Apply to $-w$ as well.
+
+Set $e=s_{\hat g}+4$. Solve for $u=1+w$ by
+\[
+  Lw=-e(1+w)-12w^2-4w^3 .
+\]
+Since $\|e\|_p=o(1)$ this is a contraction on a sup norm ball of radius $2C\|e\|_p$, and elliptic regularity gives smoothness. Then $u^2\hat g$ has scalar $-4$, hence realizes the class Yamabe constant by the sign and H\"older inequality. Moreover $\|\Delta w\|_2=o(1)$. Integration by parts against $w$ in the divergence of $|dw|^2\nabla w$ gives $\|dw\|_4^2\le C\|w\|_\infty\|\nabla^2 w\|_2$. Integrated Bochner and the uniform Ricci $L^2$ bound then give
+\[
+ \|\nabla^2w\|_2^2\le\|\Delta w\|_2^2+C\|dw\|_4^2,\qquad
+  \|\nabla^2w\|_2+\|dw\|_4^2=o(1).
+\]
+Thus the conformal Ricci correction tends to zero in $L^2$, and the Weyl-square measures are unchanged. In the limit that identifies the two summing points the Euler measure has an atom of mass $-16\pi^2$. Diameter and lower volume bounds persist by uniform equivalence. Both oriented existence theorems apply on $H$, yet the limiting volume is the sum of the two original volumes. At this level of compactness the sign of the lost Euler measure cannot be inferred from a bound on curvature energy alone.
+
+\section*{Open problems}
+\phantomsection\addcontentsline{toc}{section}{Open problems}
+
+Does any prime-selected exotic knot bar have nonzero forward degree? A calculation of the sum \eqref{mod} would suffice if its residue is nonzero. At the balanced endpoint it remains to decide whether the unperturbed equations have solutions, and whether an invariant retaining further data can distinguish a stabilized sphere. Finally, is $Y(H)<-8\sqrt2\,\pi$? The examples separate three possible losses of compactness. A proof at bare $L^2$ would have to exploit small monopole defect to control the sign of a concentrated Euler measure. Unrestricted collapse poses the additional problem of recovering an oriented parallel line from the two local axes.
+
+\paragraph{Authorship and assistance.}
+Haozun Huang directed the questions and is responsible for the results and exposition. AI tools assisted with deductions, consistency checks, computation and manuscript preparation. The accompanying Python checks cover finite algebraic identities and examples. The analytic arguments are given in the text.
+
+\medskip
+\noindent{\small\copyright\ 2026 Haozun Huang. The article is licensed under
+\href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons Attribution 4.0 International}.}

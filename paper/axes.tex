@@ -1,0 +1,127 @@
+\section{Two spinor axes and the Yamabe defect}\label{axes}
+
+\subsection{An intrinsic spectral estimate}
+
+On the homotopy sphere $H=E\#(-E)$ apply \cite[Corollary~4.2]{D} in each orientation, using \cite[Theorems A and B]{Huang}. This gives two solutions on the \emph{same} metric. There is no identification of their gauge fields. If $\delta=S-3c<c$ both charges are $q_*$, since any strict decrease costs at least $c$. In each orientation \eqref{ordinarydefect} gives
+\begin{equation}\label{double}
+ \mathcal G\le2\delta,\qquad \|F^-\|_2^2\le\delta,\qquad
+ \int eu^2\le\delta,\qquad \|u-3s^-/2\|_2^2\le24\delta .
+\end{equation}
+Thus both densities $u^2$ approach the \emph{same} $9(s^-)^2/4$ in $L^1$ as $\delta\to0$. Adding their scalar costs as if they lay on disjoint pieces would overcount. We henceforth use the Yamabe metric of each class with $s=-4$. At the maximum of $u$ the Dirac square gives $u^2/6\le u$, so $0\le u\le6$. The volume is $Y(H,[g])^2/16$. Call a sequence with $\delta\to0$ an endpoint sequence.
+
+Let $\lambda_\pm(g)$ be the bottom of the connection Laplacian on $\operatorname{Sym}^2_0(\Lambda^\pm)$ with the induced Levi-Civita connection. Both numbers are positive on each smooth metric of $H$. A nonzero parallel traceless symmetric operator on a Euclidean three-plane bundle has a simple eigenspace, giving a parallel real line. On a simply connected base the line has a parallel unit section, an impossible nonzero harmonic two-form as $b_2=0$.
+We claim that for $\lambda=\max(\lambda_+,\lambda_-)$,
+\begin{equation}\label{spectral}
+                 \delta\ge\frac{64\pi^2/3}{1900+24300/\lambda}.
+\end{equation}
+For either orientation form the traceless part of the moment matrix and its homogeneous extension
+\[
+                 Q_0=M-\tfrac13 m_0 I,\qquad Z=\sqrt u\,Q_0 .
+\]
+These are gauge-independent tensors in the self-dual bundle for this orientation. In fact the spin action identifies its three coordinates with the self-dual form indices. At zeros take $Z=0$. On the unit sphere $|C_a|\le3$ and $|\dot C_a|\le6|\dot z|$ by the three doublet actions. Thus $|Q_0|\le9$, $|\dot Q_0|\le36|\dot z|$, and the homogeneous extension satisfies $\int|\nabla Z|^2\le45^2\mathcal G\le4050\delta$. Furthermore
+\[
+ |Q_0|^2=\tfrac23m_0^2-\kappa\ge 2/27-(32/9)e-\kappa,
+\]
+by the tangent inequality at $m_0=1/3$ and $|m_0-1/3|\le8e$. From $\int|\mu|^2\ge12\pi^2$ and $\int e u^2\le\delta$ one gets $\int u^2\ge24(12\pi^2-\delta)$. Thus
+\[
+ 6\int |Z|^2\ \ge\ \int u^2 |Q_0|^2
+ \ \ge\ \tfrac{64}{3}\pi^2-1900\delta .
+\]
+Here \eqref{equalize} bounds the $\kappa$ integral by $1894\delta$. The Rayleigh inequalities give $6\int|Z|^2\le24300\delta/\lambda_\pm$ on the respective sides. The conclusion for $\delta\ge c$ is automatic as the displayed right side of \eqref{spectral} is less than $c$. This also justifies restricting the calculation to charges $q_*$.
+In particular a lower bound for either eigenvalue forces a uniform gap. A scale-invariant bound $\|Z\|_4^2\le C\|\nabla Z\|_2^2$ on one of the two tensor bundles suffices, since the volume stays bounded in the endpoint range.
+
+The projectors have more structure than small eigenvalues. Along a normalized endpoint sequence, $m_0\to1/3$, $\kappa\to0$ in measure away from $u=0$, and $u\to6$ in $L^2$. This follows from \eqref{double} and \eqref{equalize}, since the volume of $u<3$ goes to zero. A positive semidefinite matrix of trace $1/3$ with $\kappa=0$ is $P/3$ for a rank-one orthogonal projector $P$. Consequently the distance of $Z$ to the compact orbit
+\[
+     \mathcal O=\{(\sqrt6/3)(P-I/3):\ P^2=P=P^t,\ \operatorname{tr}P=1\}
+\]
+tends to zero in every finite $L^r$, by boundedness. This statement needs no choice of signs of the approximate axes.
+
+\subsection{Lifting at Sobolev regularity}
+
+Fix a smooth background metric $h$ on $H=E\#(-E)$ and a compact set $L\subset H$ of zero $W^{1,2}$ capacity for $h$. This means there are smooth cutoffs $\xi_k$ vanishing near $L$, with $0\le\xi_k\le1$, $\xi_k\to1$ almost everywhere and $\|d\xi_k\|_{L^2(h)}\to0$. Assume $\Omega=H\setminus L$ is connected with $H^1(\Omega;\mathbb Z/2)=0$. A finite union of smooth embedded compact arcs, circles and points suffices. General position moves every bounding disk off such a set, and tubular cutoffs have energy $O(\epsilon)$ for curves and $O(\epsilon^2)$ for points. The empty set is allowed.
+\begin{thm}\label{weak}
+No endpoint sequence exists if, after pullback by orientation-preserving diffeomorphisms, on each compact subset of $\Omega$ the metrics are uniformly elliptic relative to $h$ with first derivatives bounded in $L^2(h)$, and
+\begin{equation}\label{area}
+        \sup_j\int_H\lambda_3(g_j)\lambda_4(g_j)\,dV_h<\infty,
+\end{equation}
+where $\lambda_i(g)$ are the increasing eigenvalues of $h^{-1}g$. It suffices that the product be integrable for a subsequential almost-everywhere limit on $\Omega$.
+
+If $L$ is instead any finite disjoint union of smooth embedded two-spheres, possibly knotted, the same conclusion holds without the $H^1$ hypothesis provided the area condition for the limit is strengthened to
+\begin{equation}\label{warea}
+ \int_\Omega(1+\dist_h(x,L)^{-1})\lambda_3(g)\lambda_4(g)\,dV_h<\infty .
+\end{equation}
+\end{thm}
+\begin{proof}
+Take the tensor $Z_j$ for the positive orientation. It is uniformly bounded in its own metric, $\|\nabla^{g_j}Z_j\|_2\to0$, and its distance from $\cO$ tends to zero in measure. Extend it by zero on $\Lambda^-_{g_j}$, viewing it as an endomorphism of the fixed bundle of two-forms. This splitting is parallel.
+
+On a compact subset $K$ the difference of the Levi-Civita connections from the background connection is bounded in $L^2$ by uniform ellipticity and the first derivative hypothesis. Thus the tensors are locally bounded in background $W^{1,2}$. By local Rellich compactness on a nested exhaustion, after a subsequence both $g_j$ and $Z_j$ converge almost everywhere and strongly in every finite local $L^q$, with weak first derivatives in $L^2_{\rm loc}$. The limit metric $g$ is locally uniformly elliptic on $\Omega$, with weak Levi-Civita connection given by the usual formula. Its coefficients are the weak $L^2_{\rm loc}$ limits of the connections. Indeed the inverse metrics are locally bounded and converge pointwise, so multiplication of an $L^2$ test by them converges strongly. The same argument passes $\nabla^{g_j}Z_j\to0$ to the limit in distributions.
+
+The limiting $Z$ is weakly parallel and is in the orbit almost everywhere. Write $\pi^+_g$ for the metric self-dual projection. Then
+\[
+  P=(3/\sqrt6) Z+\pi^+_g/3
+\]
+is a parallel rank-one orthogonal projector on two-forms with image in $\Lambda_g^+$. All these statements hold almost everywhere and the fields are $W^{1,2}_{\mathrm{loc}}\cap L^\infty_{\mathrm{loc}}$.
+
+\emph{Lifting the line.} This step requires care because $P$ need not be continuous. In a smooth local trivialization take the Euclidean orthogonal projector onto the same image, $PP^t/\operatorname{tr}(PP^t)$. The denominator is at least one since a nonzero idempotent has eigenvalue one. This is a $W^{1,2}_{\mathrm{loc}}$ map to $\mathbb{RP}^5$. On coordinate balls with compact closure it has a $W^{1,2}$ lift to $S^5$ by the Sobolev covering lifting theorem at exponent two, see Van Schaftingen \cite[Theorem~6.1]{VS}. One may work on smaller cubes and restrict to a good cover. Normalize each lift in the $g$ norm. On connected overlaps the inner product of two lifts is a $W^{1,2}_{\mathrm{loc}}$ sign and is constant almost everywhere, since differentiating its square shows its gradient is zero. These signs define an ordinary $\mathbb Z/2$ cocycle. The hypothesis on $\Omega$ gives compatible signs and a global weak unit lift $\omega$.
+
+The identity $P\omega=\omega$ and $\nabla P=0$ imply that $\nabla\omega$ is in the same line. Metric compatibility and $|\omega|_g=1$ make it orthogonal to the line. Hence $\nabla\omega=0$ almost everywhere and $d\omega=0$ distributionally on $\Omega$, by the torsion-free formula. These products and chain rules are valid for locally bounded Sobolev fields.
+
+\emph{Extension across the singular set.} Diagonalize $g$ relative to $h$. Every $g$-unit covariant two-form has $h$-norm squared at most $\lambda_3\lambda_4$. Fatou's lemma and \eqref{area} therefore give $\omega\in L^2(H,h)$. For any smooth test one-form $\alpha$,
+\[
+ \left|\int_\Omega d\xi_k\wedge\omega\wedge\alpha\right|
+ \le \|d\xi_k\|_{2,h}\|\omega\|_{2,h}\|\alpha\|_{\infty,h}\to0 .
+\]
+Thus its extension is weakly closed on $H$. Smooth-background Hodge theory and $b_2(H)=0$ give $\omega=d\eta$ with $\eta\in W^{1,2}(h)$, for example $\eta=d_h^*G_h\omega$ with the Green operator on two-forms. Approximation of $\eta$ by smooth forms in $W^{1,2}$ gives $\int_H\omega\wedge\omega=0$. But the same integral equals $\int_\Omega dV_g>0$ by almost-everywhere self-duality and local ellipticity on a nonempty open set. This contradiction proves the assertion.
+
+\emph{Branched double cover.} A smooth surface has zero two-capacity by a logarithmic cutoff, but its meridian can carry a sign. For the second assertion the same local argument gives a parallel line on $\Omega$.
+The mod-two Thom sequence identifies its sign class in $H^1(\Omega;\mathbb F_2)$ with a vector of meridian values, one per sphere. Indeed $H^1(H;\mathbb F_2)=H^2(H;\mathbb F_2)=0$ and $H^2(H,\Omega;\mathbb F_2)=H^0(L;\mathbb F_2)$. For zero sign the original argument works since each sphere has zero capacity. Otherwise let $B\subset L$ consist of the components with sign one. The sign double cover extends across $L\setminus B$ as an ordinary covering, then across $B$ as a smooth branched covering $\pi:\widehat H\to H$. Each normal plane bundle is trivial since the sphere is oriented and nullhomologous. The cover on each punctured tube is the ordinary angular double cover, as the base sphere is simply connected. Thus the local smooth model is $(y,z)\mapsto(y,z^2)$, and there is no additional longitude datum.
+
+We need $b_2(\widehat H)=0$. One can see this directly over $\mathbb F_2$ by the exact sequence of chains
+\[
+ 0\longrightarrow C_*(H,B)\xrightarrow{\mathrm{tr}} C_*(\widehat H)
+  \xrightarrow{\pi_*} C_*(H)\longrightarrow0 .
+\]
+Use cells adapted to the branch set, subdividing into angular sectors on its product tubes and lifting the exterior cells. Each nonbranch cell has two lifts. Transfer is their sum and any boundary faces on the branch set occur twice and disappear. Each branch cell has one lift mapping with coefficient one. This proves exactness on the cell bases. Now $H_2(H,B;\mathbb F_2)=0$ by the pair sequence since $H_2(H;\mathbb F_2)=H_1(B;\mathbb F_2)=0$. The displayed sequence gives $H_2(\widehat H;\mathbb F_2)=0$ and hence the real assertion.
+
+On the complement of $\pi^{-1}L$ take the compatible unit lift of the pulled-back line. For a smooth background metric upstairs its squared norm is bounded on each branch chart by a fixed constant times $(\lambda_3\lambda_4)\circ\pi$, since $d\pi$ is bounded and each local lift downstairs has the bound used above. Changing variables costs at most a constant times $1/|z|^2$ in the upstairs radius, or $1/\operatorname{dist}_h(\cdot,B)$ downstairs. This explains the weight in \eqref{warea}. The lifted form is in background $L^2$ and extends weakly closed over the preimages of all the spheres. Its square has strictly positive integral, contradicting $b_2(\widehat H)=0$ exactly as before.
+\end{proof}
+
+An upper bound $g\le Ch$ on the limit suffices in \eqref{warea} even if its smallest eigenvalues degenerate, by integrability of inverse normal distance. For a branch torus the relative group in the transfer sequence already has dimension at least two. We give a gauge-theoretic alternative for such strata.
+
+\subsection{A meridional holonomy test}
+
+Let $L$ now be a finite disjoint union of smooth closed embedded surfaces of arbitrary genus. Keep the local hypotheses of Theorem~\ref{weak} and the uniform bound \eqref{area}.
+On a normal disk chart $D\times B_{\rho_*}^2$ about a small coordinate patch $D$ in a component of $L$, let $a_j$ be the $g_j$ area density on the normal coordinate disks relative to $dz_1 dz_2$. Let $J_j$ be the total volume density relative to $dy_1dy_2dz_1dz_2$. Set
+\[
+  K_j(\rho)=\int_{D\times B_\rho^2}a_j^2/J_j\,dy\,dz .
+\]
+It is enough to have \emph{one} such patch of positive area, with compact base closure in a larger chart, on each component.
+
+\begin{prop}
+An endpoint sequence is impossible if on each chosen patch
+\begin{equation}\label{merid}
+               \lim_{\rho\downarrow0}\limsup_j \delta_j K_j(\rho)=0.
+\end{equation}
+A component with a nontrivial meridian sign in the limit satisfies, along that subsequence,
+\[
+                \lim_{\rho\downarrow0}\liminf_j\delta_j K_j(\rho)>0 .
+\]
+\end{prop}
+\begin{proof}
+A trivial sign class in either orientation gives a weakly closed global unit lift by the first part of Theorem~\ref{weak}, since logarithmic cutoffs have energy $O(1/|\log\rho|)$. Its square in that orientation has positive integral, which is impossible. Thus each sign class is nonzero, and the mod-two Thom sequence gives a nonzero meridian value even for nonorientable components.
+
+Fix such a component for one sign and the annulus $\rho/2\le |z|\le\rho$ with fixed small $\rho$. The adjoint holonomy of the first doublet on its normal circles must rotate some unit vector to nearly its negative, in measure in $(y,|z|)$. We justify this claim since weak convergence of the metric connections alone would not imply it.
+
+\begin{enumerate}
+\item The local metric bounds and the $Z_j$ estimates give uniform integrated $W^{1,2}$ bounds along these circles in a fixed smooth trivialization. There is strong $L^2$ convergence of $Z_j$ and the metrics on the annulus, hence in probability for their circle $L^2$ norms of differences. After discarding a set of arbitrarily small parameter measure, the circle derivative bounds may be taken arbitrarily large but fixed, by Chebyshev. The one-dimensional interpolation inequality then gives uniform-on-circle convergence in probability. This applies to the limiting fields as well. The limit axis is continuous along almost every such circle and has the prescribed sign, by restricting the local Sobolev lifts in finitely many angular sectors and using their constant overlap signs. Therefore the separated top eigenline of $Z_j$ has that same sign on circles of asymptotically full measure. Here $Z_j$ is extended by zero on the opposite summand. The convergence needed for the projector follows also by conjugating with the positive metric square root. The gap is bounded below by a fixed constant since the limit is in $\mathcal O$.
+\item On those circles choose a unit lift $\alpha_j$ along the interval $[0,2\pi]$. It changes sign between the endpoints. Differentiating a simple spectral projection in parallel frames bounds $|\nabla_{\partial_\theta}\alpha_j|$ by $C|\nabla_{\partial_\theta} Z_j|$. The integrated squared covariant derivatives of $Z_j$ and of $\psi_j$ tend to zero on the annulus. Thus the same is true along the circles in probability. For the adjoint vector $v_j=\mu_A(\psi_j)(\alpha_j)$ the covariant derivative along the circle tends to zero in $L^2$ in probability by the product rule and $u_j\le6$.
+\item Its norm stays away from zero somewhere on almost every good circle in the same limiting sense. Indeed $u_j\to6$ and $e,b,\kappa\to0$ in measure there in the annular volume sense, by \eqref{double} and \eqref{equalize} after restricting to $u_j\ge3$. In the notation there $M$ converges in distance to a rank-one positive matrix of trace $1/3$, with $a_A\to1/9$. Since $M=\sum_{i\in a}C_i C_i^t$, the components perpendicular to its leading direction have total squared norm tending to zero. Thus $|v_j|^2$ tends to $36/(8\cdot9)=1/2$ in measure. Fubini gives the required point on a proportion tending to one of the circles. The small covariant derivative propagates this lower bound around each interval. The endpoint sign and the fundamental theorem along parallel transport prove the holonomy claim.
+
+\end{enumerate}
+Use a bi-invariant metric on the adjoint group. The claim bounds the holonomy distance from the identity below by a constant $c_0>0$ on a proportion tending to one of those circles. In radial gauge this distance is at most a fixed multiple of the integral of $|F_{z_1z_2}|$ on the spanning disk, by differentiating parallel transport along radii. The bundle is smooth on each whole disk. Average over the radial parameter with normalized measure, then over $D$. For a constant $c_D>0$ independent of $\rho$ this yields
+\[
+ c_D\le\liminf_j\int_{D\times B_\rho^2}|F_{z_1z_2}|\,dy\,dz .
+\]
+The self-dual part contributes at most $C\int a_j\le C'\rho$ by \eqref{area} and the pointwise moment bound. Cauchy--Schwarz bounds the opposite part by $\|F^-\|_{2,g_j}\sqrt{K_j(\rho)}\le\sqrt{\delta_jK_j(\rho)}$. Let $\rho$ decrease. This proves the quantitative assertion and excludes \eqref{merid}.
+\end{proof}
+Geometrically $a_j^2/J_j$ is the normal area divided by the transverse area obtained by projecting the two base vectors off the normal plane. Thus \eqref{area} and a positive lower bound for this projected base area suffice by Cauchy--Schwarz. A normal circle may still collapse.

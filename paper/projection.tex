@@ -1,0 +1,158 @@
+\section{A projected curvature identity}\label{projection}
+
+We begin on an oriented closed Riemannian four-manifold. Calculations in spin frames descend to the projective structures of \S\ref{necks}. Let $U_A,U_B,U_C$ be the standard complex doublets and $\R_D^3$ the real adjoint representation. Tensor the positive spin doublet $U_0$ with
+\[
+              W=(U_A\otimes_{\C}U_B\otimes_{\C}U_C)
+                            \otimes_{\R}\R_D^3 .
+\]
+Take the real form fixed by the four quaternionic structures together with conjugation on the complexified triplet. Its real dimension is $48$. Use $-\tr(XY)/2$ on each copy of $\operatorname{Lie}(\SU(2))$ in the defining representation. Clifford multiplication is denoted by $\gamma$. Our normalization is that of \cite[\S2]{D},
+\begin{equation}\label{mom}
+ \langle\mu(\psi),\eta\otimes X\rangle
+       =\tfrac14\operatorname{Re}\langle\gamma(\eta)X\psi,\psi\rangle,\qquad
+ \|F_i^+\|_2^2-\|F_i^-\|_2^2=-c q_i .
+\end{equation}
+Until the end of this section we allow $D_A\psi=0$, $F^+=f\mu(\psi)$ with $0\le f\le1$ and $f=1$ wherever $s<0$. This is useful for the closed completion of a punctured problem. A superscript on curvature always uses the orientation of the solution being tested.
+
+\subsection{Correlations and square completions}
+
+Put $u=|\psi|^2$, $z=\psi/\sqrt u$ where $u>0$, and use real scalar products. In orthonormal bases form the three spin columns $L_j=\gamma(\eta_j)z/\sqrt2$ and the twelve gauge columns $U=(U_a,U_D)$ by applying the coroot generators to $z$. The subscript $a$ groups the three doublets. Set
+\[
+ C=L^tU=(C_a,C_D),\qquad M=C_a C_a^t,\quad m_0=\tr M,\qquad
+ a_i=|C_i|^2\quad(i=A,B,C).
+\]
+Here a matrix norm is Frobenius unless marked op. We have $L^tL=I$ and $\mu=-u C/\sqrt8$ by skew adjointness. Write $\rho_D$ for the Hermitian marginal obtained by tracing the projector onto $z$ over all doublets. Reality makes it real symmetric. Put
+\[
+ p=\tr\rho_D^2,\quad d_0=|C_D|^2,\quad d_i=|U_i^t U_D|^2,\qquad
+ T=\sum_{i<j,\ i,j\in a}|U_i^tU_j|^2 .
+\]
+The purity identities of \cite[proof of Theorem~3.1]{D} give
+\begin{align}
+ T&=4p-1+d_0/2,\qquad U_D^tU_D=4(I-\rho_D),\label{purity}\\
+ e&=|\mu(z)|^2-1/24
+   =(p-1/3)/2+(3d_0+d_A+d_B+d_C)/32.\label{defe}
+\end{align}
+Indeed for each doublet $i$ the complementary three-doublet marginal has purity $(1+\sum_{j<k,\ j,k\ne i}t_{jk})/8$, where $t_{jk}$ is the squared correlation of the two doublet blocks. Its purity equals $p/2+d_i/16$ from the doublet--triplet marginal. Taking $i=0$ gives the first equality. Adding the other three identities and subtracting this one gives \eqref{defe}. The adjoint columns are twice cross products. In particular
+\[
+ h_0=e-3d_0/32\ge0,\qquad
+ m_0+d_0=1/3+8e,\qquad m_0+d_0/4=1/3+8h_0.
+\]
+
+Write $\mathcal G=\|\nabla_A\psi\|_2^2$, $A_i=\|F_i^+\|_2^2$, $\mathcal A=\sum_i A_i$, $n_i=(-q_i)_+$ so that $A_i\ge cn_i$. Integrals use the metric volume unless a measure is displayed. Weighted spinor expressions vanish at $u=0$. The integrated Dirac identity is
+\[
+       \mathcal G+4\int f|\mu(\psi)|^2=-\tfrac14\int s u.
+\]
+Completing squares in two ways gives
+\begin{align}
+ S-cn={}&\mathcal A-cn+\mathcal G/2+\int(f-f^2)|\mu(\psi)|^2
+              +\int f e u^2 \notag\\
+       &+\tfrac1{24}\int f(u-3s^-/2)^2+\tfrac18\int s^+u,\label{ordinarydefect}\\
+ S-3A_D={}&\mathcal G+4\int f h_0 u^2+3\int(f-f^2)|\mu_D(\psi)|^2\notag\\
+       &+\tfrac16\int f(u-3s^-/4)^2+\tfrac14\int s^+u.\label{tripdefect}
+\end{align}
+For the first formula split $2f|\mu|^2$ into two copies, extracting $\mathcal A$ from one. For the second use $4|\mu|^2=u^2/6+4h_0u^2+3|\mu_D|^2$. In both formulas $fs^-=s^-$, and the squares retain their weights throughout the transition $0<f<1$. Also $\int fu^2\le24S$, since the sum of $\mathcal A$ and the cutoff error is $\int f|\mu|^2\ge\int fu^2/24$.
+
+\subsection{Eliminating the spin curvature}
+
+\begin{lem}\label{projtest}
+Put $\Pi=I-LL^t$ and $R=\Pi U C^t$, viewed as a linear map on self-dual two-forms. Then
+\begin{equation}\label{test}
+                    \int f u^2 |R|^2\le416\mathcal G .
+\end{equation}
+\end{lem}
+\begin{proof}
+Let $V=\rho_*(\mu(\psi))\psi=-u^{3/2}UC^t/\sqrt8$, where $\rho_*$ is the gauge action. Define
+\[
+               B=\Pi V/u=-\sqrt{u/8}\,R,\qquad B(0)=0 .
+\]
+For every two-form component, the spin part of $d_\nabla^2\psi$ lies in $\operatorname{im}L$. Its contraction against $B$ vanishes even when the background is far from Einstein. The self-dual gauge contribution pairs to $f|\Pi V|^2/u$.
+
+For a unit spinor the operator norms of $L,U$ are at most $1,\sqrt7$. For $U$ this follows by Cauchy--Schwarz from the three quaternionic actions and the triplet action of speed two. The same bounds times $|\dot z|$ hold for their derivatives. Hence
+\[
+ |C|\le\sqrt{21},\quad|\dot C|\le2\sqrt{21}|\dot z|,\quad
+ \|\dot\Pi\|_{\rm op}\le2|\dot z|,\quad
+ |R|\le7\sqrt3,\quad|\dot R|\le35\sqrt3|\dot z|.
+\]
+The degree-one extension has Lipschitz constant at most $42\sqrt{3/8}<26$ by separating radius and direction, also on segments through zero. Equivariance and the Sobolev chain rule give $|\nabla B|\le26|\nabla_A\psi|$ almost everywhere in parallel frames. Smooth approximation justifies the test. Since $|d_\nabla^*B|\le2|\nabla B|$, integration by parts gives
+\[
+ \tfrac18\int f u^2 |R|^2
+   =\int\langle\nabla_A\psi,d_\nabla^*B\rangle\le52\mathcal G .
+\]
+No derivative of the curvature or of the cutoff enters.
+\end{proof}
+
+\begin{lem}\label{correlations}
+For $b=\sum_{i\in a}(a_i-m_0/3)^2$ and $\kappa=m_0^2-\tr M^2$ one has
+\begin{equation}\label{pointwise}
+ d_0\le18|R|^2+576h_0,\qquad
+ \tfrac32b+\kappa\le2|R|^2+230e .
+\end{equation}
+\end{lem}
+\begin{proof}
+The triplet columns give
+\[
+ U_D^tR=C_D^t(8I/3-CC^t)
+       +(U_D^tU_D-8I/3)C_D^t+U_D^tU_a C_a^t .
+\]
+If $h_0\le1/48$, then $|C|^2\le4(1/3+8h_0)\le2$. The last two terms have combined norm bounded by
+$4\sqrt{2h_0}|C_D|+\sqrt{32h_0}|C_a|\le8\sqrt{2h_0}$.
+The first term has norm at least $2|C_D|/3$. Since $\|U_D\|_{\rm op}\le2$, squaring $|C_D|\le3|R|+12\sqrt{2h_0}$ proves the bound. Otherwise $d_0\le12<576h_0$.
+
+For $R_a=\Pi U_a C_a^t$, the three diagonal Gram blocks are identities. The off-diagonal terms give
+\begin{align*}
+ |R_a|^2&\ge m_0-\tr M^2-2\sqrt{T\sum_{i<j}a_i a_j}\\
+         &\ge\kappa+\tfrac32 b+m_0-2m_0^2-T/3 .
+\end{align*}
+Indeed $2\sqrt{Tx}\le T/3+3x$ and $\sum_{i<j}a_i a_j=m_0^2/3-b/2$.
+Now $m_0\le9$, $|m_0-1/3|\le8e$, $T\le1/3+8e$ and $d_0\le32e/3$. Thus
+\[
+ 2m_0^2-m_0+T/3=(2m_0-1/3)(m_0-1/3)+(T-1/3)/3\le144e .
+\]
+Combine this with $|R_a|^2\le2|R|^2+8d_0$.
+\end{proof}
+
+\subsection{Three consequences for the charge}
+
+\begin{proof}[Proof of Theorem~\ref{A}]
+By \eqref{test}, \eqref{pointwise} and \eqref{tripdefect},
+\[
+ A_D\le936\mathcal G+72\int f h_0u^2\le936(S-3A_D).
+\]
+Thus $S\ge(3+1/936)cn_D$. Set $\delta_q=S-cn$. The second pointwise estimate gives
+\begin{equation}\label{equalize}
+ \int f u^2(\tfrac32 b+\kappa)\le1894\delta_q,\qquad
+ A_D\le4\delta_q/3,\qquad
+ |A_i-A_j|^2\le1000 S\delta_q
+\end{equation}
+for doublets $i,j$. For the last assertion use $A_i=\int f^2u^2a_i/8$, $(a_i-a_j)^2\le2b$ and Cauchy--Schwarz with mass $\int fu^2\le24S$. The first constant is $2\cdot416\cdot2+230$.
+
+For integral charges with $n\ge1$ put $x=\delta_q/c$. The nonnegative errors $A_i/c-n_i$ sum to at most $x$, so
+\[
+      n_D\le4x/3,\qquad
+      \max_{i,j\in a}|n_i-n_j|\le x+\sqrt{1000(n+x)x}.
+\]
+For $x\le1/(1250n)$ the right side is strictly below one even at $n=1$. The three integers coincide and $n_D=0$, proving the asserted congruence gap.
+
+Finally, for $e\le1/160$ the lower eigenvalue bounds for the two diagonal blocks of $U^tU$ are
+\[
+  1-\sqrt{2/3+16e}>3/25,\qquad
+  8/3-4\sqrt{2e}>2 .
+\]
+Indeed the off-diagonal part within the doublets has squared norm $2T$, and $\|\rho_D-I/3\|^2\le2e$. The remaining cross block has squared norm at most $32e<6/25$. The Schur complement is positive. Any nonzero infinitesimal gauge stabilizer is parallel and hence nonzero everywhere. It forces $|\mu(\psi)|^2\ge b_*u^2$ with $b_*=1/24+1/160$ at every point. Completing the Dirac square with $b_*$ in place of $1/24$ gives
+\[
+            cn\le\mathcal A\le\frac1{256b_*}\int(s^-)^2 .
+\]
+This proves $S/c\ge24b_* n=23n/20$ for all continuous stabilizers.
+\end{proof}
+
+\subsection{A larger affine range}
+
+\begin{cor}\label{affine}
+One can choose a simultaneous polynomial degree on the domain of \cite[Theorem~4.1]{D} that is additive on every word of homotopy spheres whose individual $\cR$ is less than $(128\pi^2/3)(4+1/5000)$.
+\end{cor}
+\begin{proof}
+We give the modification of \cite[Theorem B and \S3]{Huang}. Choose each twice-punctured problem by flattening two small balls while preserving the strict bound. On the closed completion use $f=1$ outside the flat balls, cutting off to zero near the punctures. The conformal end change of \cite[\S5.1]{D} identifies the unbroken solutions with these completed solutions. Formula~\eqref{ordinarydefect} gives $n\le4$, and Theorem~\ref{A} excludes $n=4$ at precisely the displayed threshold. All other vertices contribute componentwise nonnegative charges, so $n\le3$ on the full compactification. One uses this support restriction before making small perturbations on the finite charge rectangles.
+
+For later use recall the deletion argument. The bound is strictly below $256\pi^2$. Thus on a spin single carrying negative mass the refined decoration of \cite[\S3]{Huang} has stabilizer meeting each $G_i\times G_D$ in a finite group for $i=A,B,C$, and has finite projection to every negative doublet. The conjugated current lifts to a cycle on this smaller open set by injectivity of open inclusion on compactly supported currents. Comparisons of different single problems take place on the original targets. In a product, two witnessed negative doublets force local freeness of the retained tags, since the remaining identity component is contained in the third doublet times the triplet. Inclusion and projection forgetting the other tags preserve evaluation by \cite[Lemma~11.1]{D}. An omitted spin position with any negative coordinate now gives zero, and an omitted spin zero coefficient can be replaced by the transport unit \cite[Lemma~12.1]{D}.
+
+At $q_*$ retain one position witnessing two doublets if possible. Otherwise retain witnesses for the first two and omit a witness for the third. Only one negative position can survive. Its budget of three forces precisely $q_*$ there and zero elsewhere. Summation gives the word identity. Each finite subsystem is realized with the same original comparison paths, unit copies and clean copies. The rational linear extension of \cite[\S12]{D} imposes all these identities simultaneously.
+\end{proof}
